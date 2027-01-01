@@ -1,0 +1,15 @@
+{
+  "handbook.md": [
+    ["> **Sources:** `CONTENT.md` (project course: JavaScript app, MongoDB, AWS ECR), `CONTENT2.md` (its chapter outline) and `CONTENT3.md` (KodeKloud concept course). Speech-to-text errors were corrected from context.", "> **Sources:** These notes are my own summary of two free video courses: \"Docker Tutorial for Beginners\" by TechWorld with Nana (the project course) and \"Docker Tutorial for Beginners\" by KodeKloud on freeCodeCamp.org (the concept course)."],
+    ["The examples in `docker/examples` were run on", "The Node.js project in chapter 12 was run on"],
+    ["Problems both courses describe:", "Common problems:"],
+    ["- The concept course shows a Ubuntu example: about 120 MB base, about 300 MB packages, then small layers.", "- Example sizes for an Ubuntu-based image: about 120 MB base, about 300 MB packages, then small layers."],
+    ["Courses' steps for Ubuntu:", "Steps for Ubuntu:"],
+    ["This is the tested file in `examples/profile-app`.", "This Dockerfile builds the profile app used in chapter 12."],
+    ["The project course advises setting such values outside the image, so a change needs no rebuild.", "Set such values outside the image, so a change needs no rebuild."],
+    ["The course first uses `--link redis:redis`, which adds a hosts entry.", "Older tutorials use `--link redis:redis`, which adds a hosts entry."],
+    ["cd docker/examples/profile-app\n", "cd profile-app      # the folder with the Dockerfile and compose.yaml\n"],
+    ["not 50% of the whole host as the course words it.", "not 50% of the whole host."]
+  ],
+  "interview.md": [], "visual.md": [], "cheatsheet.md": []
+}

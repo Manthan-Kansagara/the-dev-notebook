@@ -1,0 +1,25 @@
+{
+  "name": "notes-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "node scripts/import-notes.mjs",
+    "pdf": "node scripts/build-pdfs.mjs",
+    "build": "astro build && node scripts/check.mjs",
+    "preview": "astro preview",
+    "dev": "astro dev"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "@fontsource-variable/inter": "^6.0.3",
+    "@fontsource/ibm-plex-mono": "^6.0.2",
+    "astro": "^7.3.8"
+  },
+  "devDependencies": {
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.5",
+    "node": "^22.24.0",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.66.1"
+  }
+}

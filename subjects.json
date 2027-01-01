@@ -1,0 +1,21 @@
+{
+  "site": "https://backend-notes.vercel.app",
+  "portfolio": "https://portfolio-5f40.vercel.app",
+  "pdfBase": "/pdf",
+  "subjects": [
+    {
+      "slug": "docker", "title": "Docker", "area": "DevOps and tools",
+      "source": "04-devops-and-tools/docker", "checked": "December 2026",
+      "about": "Images, containers, networks, volumes, Compose and registries.",
+      "versions": "Docker Engine 29 and Compose v5",
+      "credits": [
+        { "title": "Docker Tutorial for Beginners", "by": "TechWorld with Nana", "url": "https://www.youtube.com/watch?v=3c-iBn73dDE" },
+        { "title": "Docker Tutorial for Beginners", "by": "KodeKloud, on freeCodeCamp.org", "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo" }
+      ],
+      "pdfs": {
+        "handbook": "Docker_Learning_Handbook", "interview": "Docker_Interview_Answer_Guide",
+        "visual": "Docker_Visual_Learning_Guide", "cheatsheet": "Docker_Revision_Cheat_Sheet"
+      }
+    }
+  ]
+}
