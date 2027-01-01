@@ -7,7 +7,7 @@ sidebar: {"label":"3. Architecture overview","order":3}
 
 <nav class="doc-tabs" aria-label="Kafka documents" data-pagefind-ignore><a href="/kafka/handbook/" aria-current="true">Handbook</a><a href="/kafka/interview/">Interview</a><a href="/kafka/visual/">Visual guide</a><a href="/kafka/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Apache Kafka 4.4</span><a href="/pdf/Kafka_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Apache Kafka 4.4</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Kafka_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 :::tip[In simple words]
 Writers on one side, readers on the other, and a team of servers in the middle that stores everything.

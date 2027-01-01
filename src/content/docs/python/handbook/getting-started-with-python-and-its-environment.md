@@ -7,7 +7,7 @@ sidebar: {"label":"1. Getting Started with Python and Its Environment","order":2
 
 <nav class="doc-tabs" aria-label="Python documents" data-pagefind-ignore><a href="/python/handbook/" aria-current="true">Handbook</a><a href="/python/interview/">Interview</a><a href="/python/visual/">Visual guide</a><a href="/python/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.13</span><a href="/pdf/Python_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.13</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Python_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 **Course files:** `00_python/`, `01_virtual/requirements.txt`, `readme.md`, and the course board
 

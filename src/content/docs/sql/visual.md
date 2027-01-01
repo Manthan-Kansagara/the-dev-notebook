@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:165}"}]
 
 <nav class="doc-tabs" aria-label="SQL documents" data-pagefind-ignore><a href="/sql/handbook/">Handbook</a><a href="/sql/interview/">Interview</a><a href="/sql/visual/" aria-current="true">Visual guide</a><a href="/sql/cheatsheet/">Cheat sheet</a><a href="/sql/practice/">Practice</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, with MySQL 8.4 notes</span><a href="/pdf/SQL_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, with MySQL 8.4 notes</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/SQL_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams in the same order as the handbook, each with one line to say.
 

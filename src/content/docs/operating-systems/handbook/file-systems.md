@@ -7,7 +7,7 @@ sidebar: {"label":"16. File Systems","order":16}
 
 <nav class="doc-tabs" aria-label="Operating Systems documents" data-pagefind-ignore><a href="/operating-systems/handbook/" aria-current="true">Handbook</a><a href="/operating-systems/interview/">Interview</a><a href="/operating-systems/visual/">Visual guide</a><a href="/operating-systems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="/pdf/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 All numbers are playlist positions. The captions of Gate Smashers 88 (Unix inode) were not usable, so the inode part of this chapter is **added** material and is not taken from that lecture. Boxes marked **Added** hold material that is not in the lectures, and corrections.
 

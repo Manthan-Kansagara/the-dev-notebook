@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:165}"}]
 
 <nav class="doc-tabs" aria-label="DBMS documents" data-pagefind-ignore><a href="/dbms/handbook/">Handbook</a><a href="/dbms/interview/" aria-current="true">Interview</a><a href="/dbms/visual/">Visual guide</a><a href="/dbms/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, MySQL 8.4 and Oracle PL/SQL</span><a href="/pdf/DBMS_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, MySQL 8.4 and Oracle PL/SQL</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/DBMS_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 Questions with short spoken answers, real-life examples and traps.
 

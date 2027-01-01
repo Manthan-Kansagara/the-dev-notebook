@@ -7,7 +7,7 @@ sidebar: {"label":"5. Encapsulation, Packages and Access Modifiers","order":5}
 
 <nav class="doc-tabs" aria-label="Object-Oriented Programming documents" data-pagefind-ignore><a href="/oop/handbook/" aria-current="true">Handbook</a><a href="/oop/interview/">Interview</a><a href="/oop/visual/">Visual guide</a><a href="/oop/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Java 25, with Python and C++</span><a href="/pdf/Object_Oriented_Programming_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Java 25, with Python and C++</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Object_Oriented_Programming_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Kunal 2 and 4 and Telusko 33 and 34 could not be downloaded. For Kunal, his GitHub notes and code on packages and access control are used instead.
 

@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:15}"}]
 
 <nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/">Handbook</a><a href="/high-level-design/interview/" aria-current="true">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/High_Level_Design_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 How to approach a question, how deep to go, and a spoken answer for each one.
 

@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/">Handbook</a><a href="/docker/interview/" aria-current="true">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Docker_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 How to approach a question, how deep to go and where to stop, followed by spoken answers.
 

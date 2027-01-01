@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/" aria-current="true">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Redis_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams, flowcharts and mind maps in the same order as the Redis Learning Handbook. Study the picture, read "How to read it", then try the command. Sections marked **extra** go beyond the videos.
 

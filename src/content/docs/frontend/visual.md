@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:210}"}]
 
 <nav class="doc-tabs" aria-label="Frontend documents" data-pagefind-ignore><a href="/frontend/handbook/">Handbook</a><a href="/frontend/interview/">Interview</a><a href="/frontend/visual/" aria-current="true">Visual guide</a><a href="/frontend/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>React 19, TypeScript 7 and Vite 8</span><a href="/pdf/Frontend_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>React 19, TypeScript 7 and Vite 8</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Frontend_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams, flowcharts and mind maps in the same order as the handbook.
 

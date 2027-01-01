@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:165}"}]
 
 <nav class="doc-tabs" aria-label="Operating Systems documents" data-pagefind-ignore><a href="/operating-systems/handbook/">Handbook</a><a href="/operating-systems/interview/">Interview</a><a href="/operating-systems/visual/" aria-current="true">Visual guide</a><a href="/operating-systems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="/pdf/Operating_Systems_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Operating_Systems_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams in the same order as the handbook, each with one line to say.
 

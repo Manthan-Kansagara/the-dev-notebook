@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:210}"}]
 
 <nav class="doc-tabs" aria-label="Backend Concepts documents" data-pagefind-ignore><a href="/backend-concepts/handbook/">Handbook</a><a href="/backend-concepts/interview/">Interview</a><a href="/backend-concepts/visual/" aria-current="true">Visual guide</a><a href="/backend-concepts/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python, SQL and Go examples</span><a href="/pdf/Backend_Concepts_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python, SQL and Go examples</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Backend_Concepts_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams and flowcharts in the same order as the Backend Concepts Learning Handbook. Study the picture, then read "How to read it".
 

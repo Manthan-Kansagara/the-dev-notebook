@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/" aria-current="true">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Redis_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
 
 Everything on a few pages for the night before.
 

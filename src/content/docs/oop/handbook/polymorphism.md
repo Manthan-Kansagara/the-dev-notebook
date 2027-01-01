@@ -7,7 +7,7 @@ sidebar: {"label":"7. Polymorphism","order":7}
 
 <nav class="doc-tabs" aria-label="Object-Oriented Programming documents" data-pagefind-ignore><a href="/oop/handbook/" aria-current="true">Handbook</a><a href="/oop/interview/">Interview</a><a href="/oop/visual/">Visual guide</a><a href="/oop/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Java 25, with Python and C++</span><a href="/pdf/Object_Oriented_Programming_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Java 25, with Python and C++</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Object_Oriented_Programming_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Kunal 3 and Telusko 32, 35, 36 and 39 could not be downloaded. Kunal's notes and Shapes code are used instead.
 

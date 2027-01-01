@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:210}"}]
 
 <nav class="doc-tabs" aria-label="Python documents" data-pagefind-ignore><a href="/python/handbook/">Handbook</a><a href="/python/interview/">Interview</a><a href="/python/visual/" aria-current="true">Visual guide</a><a href="/python/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.13</span><a href="/pdf/Python_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.13</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Python_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams, flowcharts, mind maps and memory pictures for all 20 chapters.
 

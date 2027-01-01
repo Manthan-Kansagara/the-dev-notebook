@@ -7,7 +7,7 @@ sidebar: {"label":"3. Processes","order":3}
 
 <nav class="doc-tabs" aria-label="Operating Systems documents" data-pagefind-ignore><a href="/operating-systems/handbook/" aria-current="true">Handbook</a><a href="/operating-systems/interview/">Interview</a><a href="/operating-systems/visual/">Visual guide</a><a href="/operating-systems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="/pdf/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Each topic starts in plain words, then gives the exact definition. Purple boxes hold what the lecturers said. Yellow **Added** boxes hold extra facts and corrections that are not in the videos.
 

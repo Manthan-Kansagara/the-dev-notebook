@@ -7,7 +7,7 @@ sidebar: {"label":"6. Commerce and trading","order":6}
 
 <nav class="doc-tabs" aria-label="LLD Interview Problems documents" data-pagefind-ignore><a href="/lld-problems/handbook/" aria-current="true">Handbook</a><a href="/lld-problems/interview/">Interview</a><a href="/lld-problems/visual/">Visual guide</a><a href="/lld-problems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/LLD_Interview_Problems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/LLD_Interview_Problems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Two problems where money and goods must move together: a shop and a stock exchange. The large versions are in the High Level Design handbook: the shop in 9.3, the stock broker in 10.3. Here we look at the classes and the code inside one process. The hold and lock basics are in chapter 3 of this handbook.
 

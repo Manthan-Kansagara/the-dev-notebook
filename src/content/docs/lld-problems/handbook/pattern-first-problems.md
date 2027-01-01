@@ -7,7 +7,7 @@ sidebar: {"label":"1. Pattern-first problems","order":1}
 
 <nav class="doc-tabs" aria-label="LLD Interview Problems documents" data-pagefind-ignore><a href="/lld-problems/handbook/" aria-current="true">Handbook</a><a href="/lld-problems/interview/">Interview</a><a href="/lld-problems/visual/">Visual guide</a><a href="/lld-problems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/LLD_Interview_Problems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/LLD_Interview_Problems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Four problems where one design pattern does most of the work. The patterns are taught in the Low Level Design handbook ("the LLD handbook" below), so here we only say what varies and why the pattern fits. Interpreter is the exception: it is taught here, in 1.4. Code is Python 3.11 and shortened. Money is in whole paise.
 

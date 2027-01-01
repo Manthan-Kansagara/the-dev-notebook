@@ -7,7 +7,7 @@ sidebar: {"label":"How to use this handbook","order":1}
 
 <nav class="doc-tabs" aria-label="Python documents" data-pagefind-ignore><a href="/python/handbook/" aria-current="true">Handbook</a><a href="/python/interview/">Interview</a><a href="/python/visual/">Visual guide</a><a href="/python/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.13</span><a href="/pdf/Python_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.13</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Python_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Chapters 1 to 20, built from the public course code, the course board and additional reliable material. Chapters 1 to 14 cover the language and its tools, Chapters 15 to 19 the course challenges, and Chapter 20 the URL shortener project.
 

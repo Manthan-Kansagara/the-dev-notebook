@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/" aria-current="true">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Docker_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
 
 Everything on a few pages for the night before.
 

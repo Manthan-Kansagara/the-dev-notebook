@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:165}"}]
 
 <nav class="doc-tabs" aria-label="SQL documents" data-pagefind-ignore><a href="/sql/handbook/">Handbook</a><a href="/sql/interview/">Interview</a><a href="/sql/visual/">Visual guide</a><a href="/sql/cheatsheet/" aria-current="true">Cheat sheet</a><a href="/sql/practice/">Practice</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, with MySQL 8.4 notes</span><a href="/pdf/SQL_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, with MySQL 8.4 notes</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/SQL_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
 
 Everything on a few pages for the night before.
 

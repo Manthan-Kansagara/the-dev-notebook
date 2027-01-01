@@ -7,7 +7,7 @@ sidebar: {"label":"17. Protection, Security and Linux Commands","order":17}
 
 <nav class="doc-tabs" aria-label="Operating Systems documents" data-pagefind-ignore><a href="/operating-systems/handbook/" aria-current="true">Handbook</a><a href="/operating-systems/interview/">Interview</a><a href="/operating-systems/visual/">Visual guide</a><a href="/operating-systems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="/pdf/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 All numbers are playlist positions. The answers on `chmod` and `lseek` were checked with Python. Boxes marked **Added** hold material that is not in the lectures, and corrections.
 

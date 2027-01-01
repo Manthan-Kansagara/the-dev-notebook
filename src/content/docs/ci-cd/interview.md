@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="CI/CD documents" data-pagefind-ignore><a href="/ci-cd/handbook/">Handbook</a><a href="/ci-cd/interview/" aria-current="true">Interview</a><a href="/ci-cd/visual/">Visual guide</a><a href="/ci-cd/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>GitHub Actions and Node.js 22</span><a href="/pdf/CI_CD_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>GitHub Actions and Node.js 22</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/CI_CD_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 How deep to go and where to stop, followed by spoken answers for a backend developer. The answers use the handbook, including chapter 7, which is not from the video.
 

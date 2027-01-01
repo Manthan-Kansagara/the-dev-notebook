@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:210}"}]
 
 <nav class="doc-tabs" aria-label="Backend Concepts documents" data-pagefind-ignore><a href="/backend-concepts/handbook/">Handbook</a><a href="/backend-concepts/interview/" aria-current="true">Interview</a><a href="/backend-concepts/visual/">Visual guide</a><a href="/backend-concepts/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python, SQL and Go examples</span><a href="/pdf/Backend_Concepts_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python, SQL and Go examples</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Backend_Concepts_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 How to approach a question, how deep to go, and a spoken answer for each one.
 

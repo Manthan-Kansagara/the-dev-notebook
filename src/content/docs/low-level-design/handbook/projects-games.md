@@ -7,7 +7,7 @@ sidebar: {"label":"8. Projects: games","order":8}
 
 <nav class="doc-tabs" aria-label="Low Level Design documents" data-pagefind-ignore><a href="/low-level-design/handbook/" aria-current="true">Handbook</a><a href="/low-level-design/interview/">Interview</a><a href="/low-level-design/visual/">Visual guide</a><a href="/low-level-design/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/Low_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Low_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Three board games with one shared skeleton. Design them **top-down**: start with the game, then add the board, players, rules and observers as you find that you need them. The 45-minute plan is in 7.1. Strategy and observer are explained in chapter 5, mediator and memento in chapter 6, factory and singleton in chapter 3.
 

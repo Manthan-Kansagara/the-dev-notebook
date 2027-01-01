@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:165}"}]
 
 <nav class="doc-tabs" aria-label="Computer Networks documents" data-pagefind-ignore><a href="/computer-networks/handbook/">Handbook</a><a href="/computer-networks/interview/">Interview</a><a href="/computer-networks/visual/">Visual guide</a><a href="/computer-networks/cheatsheet/" aria-current="true">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>TCP/IP, OSI and GATE topics</span><a href="/pdf/Computer_Networks_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>TCP/IP, OSI and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Computer_Networks_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
 
 Everything on a few pages for the night before.
 

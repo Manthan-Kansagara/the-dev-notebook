@@ -7,7 +7,7 @@ sidebar: {"label":"8. Designs: social, chat and media","order":8}
 
 <nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Seven designs about people, messages and large files. The same ideas return in each: push or pull, small rows in a database with big bytes in object storage, and work moved to a queue. All traffic inputs are assumptions unless the text says otherwise.
 

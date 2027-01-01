@@ -7,7 +7,7 @@ sidebar: {"label":"2. Classes, Objects and Memory","order":2}
 
 <nav class="doc-tabs" aria-label="Object-Oriented Programming documents" data-pagefind-ignore><a href="/oop/handbook/" aria-current="true">Handbook</a><a href="/oop/interview/">Interview</a><a href="/oop/visual/">Visual guide</a><a href="/oop/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Java 25, with Python and C++</span><a href="/pdf/Object_Oriented_Programming_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Java 25, with Python and C++</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Object_Oriented_Programming_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Telusko 26 (naming convention) could not be downloaded, so that topic is written from standard Java style.
 

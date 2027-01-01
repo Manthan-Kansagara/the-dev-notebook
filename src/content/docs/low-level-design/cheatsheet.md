@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:15}"}]
 
 <nav class="doc-tabs" aria-label="Low Level Design documents" data-pagefind-ignore><a href="/low-level-design/handbook/">Handbook</a><a href="/low-level-design/interview/">Interview</a><a href="/low-level-design/visual/">Visual guide</a><a href="/low-level-design/cheatsheet/" aria-current="true">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/Low_Level_Design_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Low_Level_Design_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
 
 Everything on a few pages for the night before.
 

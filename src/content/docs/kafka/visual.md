@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="Kafka documents" data-pagefind-ignore><a href="/kafka/handbook/">Handbook</a><a href="/kafka/interview/">Interview</a><a href="/kafka/visual/" aria-current="true">Visual guide</a><a href="/kafka/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Apache Kafka 4.4</span><a href="/pdf/Kafka_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Apache Kafka 4.4</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Kafka_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams, flowcharts and mind maps in the same order as the Kafka Learning Handbook. Study the picture, then read "How to read it". Sections marked **extra** go beyond the videos.
 

@@ -7,7 +7,7 @@ sidebar: {"label":"5. React: router, context, Redux and a full app","order":5}
 
 <nav class="doc-tabs" aria-label="Frontend documents" data-pagefind-ignore><a href="/frontend/handbook/" aria-current="true">Handbook</a><a href="/frontend/interview/">Interview</a><a href="/frontend/visual/">Visual guide</a><a href="/frontend/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>React 19, TypeScript 7 and Vite 8</span><a href="/pdf/Frontend_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>React 19, TypeScript 7 and Vite 8</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Frontend_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 This chapter uses **React Router 7**, **React 19** and **Redux Toolkit 2**. Results marked "checked" come from real renders with React Router 7.18, React 19.3, React-Redux 9.3 and Redux Toolkit 2.17 in a simulated DOM.
 

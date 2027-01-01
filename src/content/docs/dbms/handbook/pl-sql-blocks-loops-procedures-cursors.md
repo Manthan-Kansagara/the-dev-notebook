@@ -7,7 +7,7 @@ sidebar: {"label":"9. PL/SQL: Blocks, Loops, Procedures, Cursors","order":9}
 
 <nav class="doc-tabs" aria-label="DBMS documents" data-pagefind-ignore><a href="/dbms/handbook/" aria-current="true">Handbook</a><a href="/dbms/interview/">Interview</a><a href="/dbms/visual/">Visual guide</a><a href="/dbms/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, MySQL 8.4 and Oracle PL/SQL</span><a href="/pdf/DBMS_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, MySQL 8.4 and Oracle PL/SQL</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/DBMS_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 PL/SQL is Oracle's syntax. PostgreSQL uses PL/pgSQL (similar) and MySQL has its own stored-program syntax. The examples below are Oracle and were run on Oracle Database Free in Docker. To try them yourself, use Oracle Live SQL or SQL*Plus with `SET SERVEROUTPUT ON`.
 

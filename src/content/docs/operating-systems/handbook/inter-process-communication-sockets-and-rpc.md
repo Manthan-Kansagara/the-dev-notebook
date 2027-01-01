@@ -7,7 +7,7 @@ sidebar: {"label":"4. Inter-Process Communication, Sockets and RPC","order":4}
 
 <nav class="doc-tabs" aria-label="Operating Systems documents" data-pagefind-ignore><a href="/operating-systems/handbook/" aria-current="true">Handbook</a><a href="/operating-systems/interview/">Interview</a><a href="/operating-systems/visual/">Visual guide</a><a href="/operating-systems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="/pdf/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Concepts, Linux and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Operating_Systems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Purple boxes hold what the lecturer said. Yellow **Added** boxes hold extra facts and corrections. The recording of Neso 27 (synchronization and buffering in message passing) was not available, so those two topics are written as **Added** material.
 

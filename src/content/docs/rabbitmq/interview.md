@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="RabbitMQ documents" data-pagefind-ignore><a href="/rabbitmq/handbook/">Handbook</a><a href="/rabbitmq/interview/" aria-current="true">Interview</a><a href="/rabbitmq/visual/">Visual guide</a><a href="/rabbitmq/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>RabbitMQ 4.4</span><a href="/pdf/RabbitMQ_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>RabbitMQ 4.4</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/RabbitMQ_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 How to approach a question, how deep to go and where to stop, followed by spoken answers for a backend developer.
 

@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:60}"}]
 
 <nav class="doc-tabs" aria-label="CI/CD documents" data-pagefind-ignore><a href="/ci-cd/handbook/">Handbook</a><a href="/ci-cd/interview/">Interview</a><a href="/ci-cd/visual/" aria-current="true">Visual guide</a><a href="/ci-cd/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>GitHub Actions and Node.js 22</span><a href="/pdf/CI_CD_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>GitHub Actions and Node.js 22</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/CI_CD_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams in the same order as the CI/CD Learning Handbook. Study the picture, then read "How to read it". Section 7 and the exit codes in section 2 are not from the video.
 

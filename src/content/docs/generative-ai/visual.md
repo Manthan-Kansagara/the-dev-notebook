@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:290}"}]
 
 <nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/" aria-current="true">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Generative_AI_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
 Diagrams, how to read them, code and real output, in the handbook's order.
 

@@ -7,7 +7,7 @@ sidebar: {"label":"9. Designs: booking, commerce and location","order":9}
 
 <nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 These six designs share two hard problems: **never sell the same thing twice**, and **find what is near me**. The general tools are in earlier chapters: CAP in chapter 4, caching, CDN and consistent hashing in chapter 3, Kafka, saga and outbox in chapter 6. Unless a section says otherwise, user counts and targets are the requirements agreed with the interviewer, and the other inputs are assumptions. In every API here, the user ID comes from the verified token, never from the request body.
 

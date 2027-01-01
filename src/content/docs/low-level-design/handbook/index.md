@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:15}"}]
 
 <nav class="doc-tabs" aria-label="Low Level Design documents" data-pagefind-ignore><a href="/low-level-design/handbook/" aria-current="true">Handbook</a><a href="/low-level-design/interview/">Interview</a><a href="/low-level-design/visual/">Visual guide</a><a href="/low-level-design/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/Low_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Low_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Object-oriented design, SOLID, the design patterns, then 12 complete projects. Every topic has a simple explanation, the technical definition, a diagram and code that runs.
 

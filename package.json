@@ -1,5 +1,5 @@
 {
-  "name": "notes-site",
+  "name": "the-dev-notebook",
   "private": true,
   "type": "module",
   "scripts": {
@@ -7,7 +7,8 @@
     "pdf": "node scripts/build-pdfs.mjs",
     "build": "astro build && node scripts/check.mjs",
     "preview": "astro preview",
-    "dev": "astro dev"
+    "dev": "astro dev",
+    "build:site": "astro build"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.4",

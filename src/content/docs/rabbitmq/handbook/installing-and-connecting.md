@@ -7,7 +7,7 @@ sidebar: {"label":"2. Installing and connecting","order":2}
 
 <nav class="doc-tabs" aria-label="RabbitMQ documents" data-pagefind-ignore><a href="/rabbitmq/handbook/" aria-current="true">Handbook</a><a href="/rabbitmq/interview/">Interview</a><a href="/rabbitmq/visual/">Visual guide</a><a href="/rabbitmq/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>RabbitMQ 4.4</span><a href="/pdf/RabbitMQ_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>RabbitMQ 4.4</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/RabbitMQ_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 ## 2.1 Start it with Docker
 

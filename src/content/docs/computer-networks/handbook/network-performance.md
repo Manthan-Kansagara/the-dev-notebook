@@ -7,7 +7,7 @@ sidebar: {"label":"5. Network Performance","order":5}
 
 <nav class="doc-tabs" aria-label="Computer Networks documents" data-pagefind-ignore><a href="/computer-networks/handbook/" aria-current="true">Handbook</a><a href="/computer-networks/interview/">Interview</a><a href="/computer-networks/visual/">Visual guide</a><a href="/computer-networks/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>TCP/IP, OSI and GATE topics</span><a href="/pdf/Computer_Networks_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>TCP/IP, OSI and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Computer_Networks_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 Neso 52 (Latency) and 56 (RTT) are covered with standard definitions and the simulation in Neso 53.
 

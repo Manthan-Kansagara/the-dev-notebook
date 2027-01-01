@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:165}"}]
 
 <nav class="doc-tabs" aria-label="Computer Networks documents" data-pagefind-ignore><a href="/computer-networks/handbook/">Handbook</a><a href="/computer-networks/interview/" aria-current="true">Interview</a><a href="/computer-networks/visual/">Visual guide</a><a href="/computer-networks/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>TCP/IP, OSI and GATE topics</span><a href="/pdf/Computer_Networks_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>TCP/IP, OSI and GATE topics</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Computer_Networks_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 Questions with short spoken answers, real-life examples and traps.
 

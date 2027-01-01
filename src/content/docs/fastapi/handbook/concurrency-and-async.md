@@ -7,7 +7,7 @@ sidebar: {"label":"2. Concurrency and Async","order":3}
 
 <nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 > Research date: 24 December 2026. Measurements: Windows 11, 16 logical CPUs, Python 3.11.9, FastAPI 0.168.4, Starlette 1.11.2, Uvicorn 0.58.0, HTTPX 0.29.0, SQLAlchemy 2.1.10. Your timings will differ a little; the ratios are the lesson.
 

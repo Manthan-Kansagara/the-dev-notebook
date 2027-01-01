@@ -7,7 +7,7 @@ head: [{"tag":"style","content":"html:root{--hue:15}"}]
 
 <nav class="doc-tabs" aria-label="LLD Interview Problems documents" data-pagefind-ignore><a href="/lld-problems/handbook/">Handbook</a><a href="/lld-problems/interview/" aria-current="true">Interview</a><a href="/lld-problems/visual/">Visual guide</a><a href="/lld-problems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/LLD_Interview_Problems_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/LLD_Interview_Problems_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
 How to approach a question, how deep to go, and a spoken answer for each one.
 

@@ -7,7 +7,7 @@ sidebar: {"label":"1. Servers, Linux and How It Boots","order":1}
 
 <nav class="doc-tabs" aria-label="Linux documents" data-pagefind-ignore><a href="/linux/handbook/" aria-current="true">Handbook</a><a href="/linux/interview/">Interview</a><a href="/linux/visual/">Visual guide</a><a href="/linux/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Ubuntu 26.04 and the Red Hat family</span><a href="/pdf/Linux_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Ubuntu 26.04 and the Red Hat family</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/Linux_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 **The team used in every chapter.** *ShopKart* is a made-up online shop. **Asha** is the DevOps engineer, **Ravi** writes the backend, **Meera** tests, **Imran** joined this week. Servers: `web-01`, `web-02` (application), `db-01` (database). The app lives in `/srv/shop`, runs as the service `shop` and logs to `/var/log/shop/app.log`.
 

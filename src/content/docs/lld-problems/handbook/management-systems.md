@@ -7,7 +7,7 @@ sidebar: {"label":"4. Management systems","order":4}
 
 <nav class="doc-tabs" aria-label="LLD Interview Problems documents" data-pagefind-ignore><a href="/lld-problems/handbook/" aria-current="true">Handbook</a><a href="/lld-problems/interview/">Interview</a><a href="/lld-problems/visual/">Visual guide</a><a href="/lld-problems/cheatsheet/">Cheat sheet</a></nav>
 
-<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="/pdf/LLD_Interview_Problems_Learning_Handbook.pdf">Handbook PDF</a></p>
+<p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python 3.11</span><a href="https://github.com/Manthan-Kansagara/the-dev-notebook/raw/pdfs/LLD_Interview_Problems_Learning_Handbook.pdf">Handbook PDF</a></p>
 
 These five problems look like office software, but each one hides a shared thing that two people want at once: a book, a room, an hour, a payment, the last plate. The patterns are explained in the Low Level Design handbook. All output below comes from real runs.
 
