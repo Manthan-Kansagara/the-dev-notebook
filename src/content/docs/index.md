@@ -114,4 +114,4 @@ head: [{"tag":"title","content":"The Dev Notebook: programming, AI, CS, DevOps a
 <a href="/lld-problems/cheatsheet/" style="--hue:15">LLD Interview Problems</a>
 </div>
 
-<p class="built-by"><a href="https://portfolio-ochre-ten-68.vercel.app">Built by the author of this portfolio →</a></p>
+<p class="built-by"><a href="https://manthan-kansagara.vercel.app">Built by the author of this portfolio →</a></p>
