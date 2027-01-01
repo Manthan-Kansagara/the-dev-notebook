@@ -1,0 +1,20 @@
+{
+ "rules": [
+  [
+   "`examples/01-method-estimation` prints every estimate in this chapter; change the assumptions and run it again\\.",
+   "",
+   "Change the assumptions and calculate again."
+  ],
+  [
+   "51 topic notes in `[^`]+`, written from system design video lectures\\. This handbook condenses them\\.",
+   "",
+   "My own notes on 51 topics from system design videos by InterviewWithBunny (videos marked A), Gaurav Sen (B) and ByteByteGo (C)."
+  ]
+ ],
+ "handbook.md": [
+  [
+   "The programs in `examples/` were run and their output is real.",
+   "Program output shown here is real."
+  ]
+ ]
+}

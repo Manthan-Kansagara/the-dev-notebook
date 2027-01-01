@@ -1,20 +1,168 @@
 {
-  "site": "https://backend-notes.vercel.app",
-  "portfolio": "https://portfolio-5f40.vercel.app",
+  "site": "https://backend-concepts-at-a-glance.vercel.app",
+  "portfolio": "https://portfolio-ochre-ten-68.vercel.app",
   "pdfBase": "/pdf",
   "subjects": [
     {
-      "slug": "docker", "title": "Docker", "area": "DevOps and tools",
-      "source": "04-devops-and-tools/docker", "checked": "December 2026",
+      "slug": "fastapi",
+      "title": "FastAPI",
+      "area": "Backend and AI",
+      "source": "01-programming/fastapi",
+      "checked": "December 2026",
+      "about": "HTTP, async, validation, databases, login, testing and deployment.",
+      "versions": "FastAPI 0.168 and Pydantic 2.14",
+      "credits": [
+        {
+          "title": "FastAPI: The Complete Course",
+          "by": "Eric Roby",
+          "url": "https://github.com/codingwithroby/fastapi-the-complete-course"
+        }
+      ],
+      "pdfs": {
+        "handbook": "FastAPI_Learning_Handbook",
+        "interview": "FastAPI_Interview_Answer_Guide",
+        "visual": "FastAPI_Visual_Learning_Guide",
+        "cheatsheet": "FastAPI_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "generative-ai",
+      "title": "Generative AI",
+      "area": "Backend and AI",
+      "source": "02-ai/genai",
+      "checked": "December 2026",
+      "about": "LLM APIs, prompting, RAG, agents, MCP, memory, evaluation and security.",
+      "versions": "Python",
+      "credits": [
+        {
+          "title": "GenAI Cohort 2.0 course code",
+          "by": "Piyush Garg",
+          "url": "https://github.com/piyushgarg-dev/genai-cohort-2.0"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Generative_AI_Learning_Handbook",
+        "interview": "Generative_AI_Interview_Answer_Guide",
+        "visual": "Generative_AI_Visual_Learning_Guide",
+        "cheatsheet": "Generative_AI_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "sql",
+      "title": "SQL",
+      "area": "Data",
+      "source": "03-cs-fundamentals/sql",
+      "checked": "December 2026",
+      "about": "Queries, joins, window functions, indexes and transactions.",
+      "versions": "PostgreSQL 18, with MySQL 8.4 notes",
+      "credits": [
+        {
+          "title": "SQL course (Hindi)",
+          "by": "Chai aur Code",
+          "url": "https://www.youtube.com/@chaiaurcode"
+        },
+        {
+          "title": "sql-cc course data",
+          "by": "wajeshubham",
+          "url": "https://github.com/wajeshubham/sql-cc"
+        },
+        {
+          "title": "Mysql-course (MIT licence)",
+          "by": "Vivek Pandey",
+          "url": "https://github.com/vivekpandey76/Mysql-course"
+        }
+      ],
+      "pdfs": {
+        "handbook": "SQL_Learning_Handbook",
+        "interview": "SQL_Interview_Answer_Guide",
+        "visual": "SQL_Visual_Learning_Guide",
+        "cheatsheet": "SQL_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "redis",
+      "title": "Redis",
+      "area": "Data",
+      "source": "04-devops-and-tools/redis",
+      "checked": "December 2026",
+      "about": "Data types, expiry, caching patterns and production topics.",
+      "versions": "Redis 7.4",
+      "credits": [
+        {
+          "title": "Redis Crash Course",
+          "by": "Web Dev Simplified",
+          "url": "https://www.youtube.com/watch?v=jgpVdJB2sKQ"
+        },
+        {
+          "title": "Redis Crash Course (Hindi)",
+          "by": "Piyush Garg",
+          "url": "https://www.youtube.com/watch?v=Vx2zPMPvmug"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Redis_Learning_Handbook",
+        "interview": "Redis_Interview_Answer_Guide",
+        "visual": "Redis_Visual_Learning_Guide",
+        "cheatsheet": "Redis_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "docker",
+      "title": "Docker",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/docker",
+      "checked": "December 2026",
       "about": "Images, containers, networks, volumes, Compose and registries.",
       "versions": "Docker Engine 29 and Compose v5",
       "credits": [
-        { "title": "Docker Tutorial for Beginners", "by": "TechWorld with Nana", "url": "https://www.youtube.com/watch?v=3c-iBn73dDE" },
-        { "title": "Docker Tutorial for Beginners", "by": "KodeKloud, on freeCodeCamp.org", "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo" }
+        {
+          "title": "Docker Tutorial for Beginners",
+          "by": "TechWorld with Nana",
+          "url": "https://www.youtube.com/watch?v=3c-iBn73dDE"
+        },
+        {
+          "title": "Docker Tutorial for Beginners",
+          "by": "KodeKloud, on freeCodeCamp.org",
+          "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo"
+        }
       ],
       "pdfs": {
-        "handbook": "Docker_Learning_Handbook", "interview": "Docker_Interview_Answer_Guide",
-        "visual": "Docker_Visual_Learning_Guide", "cheatsheet": "Docker_Revision_Cheat_Sheet"
+        "handbook": "Docker_Learning_Handbook",
+        "interview": "Docker_Interview_Answer_Guide",
+        "visual": "Docker_Visual_Learning_Guide",
+        "cheatsheet": "Docker_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "high-level-design",
+      "title": "High Level Design",
+      "area": "System design",
+      "source": "05-system-design/hld",
+      "checked": "December 2026",
+      "about": "The building blocks of large systems, then 27 complete designs.",
+      "versions": "27 system designs",
+      "credits": [
+        {
+          "title": "System Design Playlist",
+          "by": "Gaurav Sen",
+          "url": "https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX"
+        },
+        {
+          "title": "System Design Interview Question",
+          "by": "InterviewWithBunny",
+          "url": "https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47"
+        },
+        {
+          "title": "System Design Interview",
+          "by": "ByteByteGo",
+          "url": "https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8"
+        }
+      ],
+      "pdfs": {
+        "handbook": "High_Level_Design_Learning_Handbook",
+        "interview": "High_Level_Design_Interview_Answer_Guide",
+        "visual": "High_Level_Design_Visual_Learning_Guide",
+        "cheatsheet": "High_Level_Design_Revision_Cheat_Sheet"
       }
     }
   ]

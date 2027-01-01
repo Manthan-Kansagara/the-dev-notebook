@@ -1,0 +1,172 @@
+{
+ "linkBase": "https://github.com/piyushgarg-dev/genai-cohort-2.0/blob/main/",
+ "links": [
+  {
+   "id": "c4b9895f3783",
+   "file": "01-tokenization/main.py"
+  },
+  {
+   "id": "04e963a8b682",
+   "file": "03-hello-world/chat.py"
+  },
+  {
+   "id": "0043bb620549",
+   "file": "03-hello-world/chat-02.py"
+  },
+  {
+   "id": "b11814ff3c76",
+   "file": "03-hello-world/chat-cot-03.py"
+  },
+  {
+   "id": "d802e8ca711f",
+   "file": "02-vector-embeddings/main.py"
+  },
+  {
+   "id": "92f6c3a3b107",
+   "file": "05-rag-1/indexing.py"
+  },
+  {
+   "id": "db37db10499d",
+   "file": "05-rag-1/chat.py"
+  },
+  {
+   "id": "b92d65dad549",
+   "file": "04-agent/main.py"
+  },
+  {
+   "id": "6e7b63e93cfe",
+   "file": "06_langraph/graph.py"
+  },
+  {
+   "id": "83b07b7963cc",
+   "file": "08_tool/graph.py"
+  },
+  {
+   "id": "38e96b13ebbe",
+   "file": "chat_graph/graph.py"
+  },
+  {
+   "id": "d5a66337c5c4",
+   "file": "09_human_in_loop/graph.py"
+  },
+  {
+   "id": "b229b9971ae8",
+   "file": "09_human_in_loop/graph.py"
+  },
+  {
+   "id": "5c1b089de040",
+   "file": "mcp.js"
+  },
+  {
+   "id": "5b185460fcd9",
+   "file": "rag_queue/queue/connection.py"
+  },
+  {
+   "id": "1a40d944f6f9",
+   "file": "rag_queue/server.py"
+  },
+  {
+   "id": "241d8821c8f0",
+   "file": "rag_queue/queue/worker.py"
+  },
+  {
+   "id": "c45ac015a77c",
+   "file": "vibe_coder/app/graph.py"
+  },
+  {
+   "id": "b1f85e17b42c",
+   "file": "vibe_coder/app/main.py"
+  },
+  {
+   "id": "0c00f35bbbb0",
+   "file": "06_langraph/code_graph.py"
+  }
+ ],
+ "rules": [
+  [
+   "Your course repository",
+   "",
+   "The course repository"
+  ],
+  [
+   "\\bYour Eraser board\\b",
+   "",
+   "The course board"
+  ],
+  [
+   "\\byour Eraser board\\b",
+   "",
+   "the course board"
+  ],
+  [
+   "\\bYour (?:own )?repository and slides\\b",
+   "",
+   "The course code and slides"
+  ],
+  [
+   "\\byour (?:own )?repository and slides\\b",
+   "",
+   "the course code and slides"
+  ],
+  [
+   "\\bYour slides\\b",
+   "",
+   "The course slides"
+  ],
+  [
+   "\\byour slides\\b",
+   "",
+   "the course slides"
+  ],
+  [
+   "\\bYour (?:own )?repository\\b",
+   "",
+   "The course repository"
+  ],
+  [
+   "\\byour (?:own )?repository\\b",
+   "",
+   "the course repository"
+  ],
+  [
+   "\\byour repo\\b",
+   "",
+   "the course code"
+  ],
+  [
+   "\\byour board\\b",
+   "",
+   "the course board"
+  ],
+  [
+   "`examples/(?:[\\w-]+/)+([\\w.-]+\\.py)`",
+   "",
+   "`$1`"
+  ],
+  [
+   "`examples/\\d+-([\\w-]+)/(?:capstone/)?`",
+   "",
+   "my `$1` practice folder"
+  ],
+  [
+   "\\bYour board\\b",
+   "",
+   "The course board"
+  ]
+ ],
+ "cut": {
+  "interview.md": [
+   "### 1.9 Talking about your project"
+  ]
+ },
+ "handbook.md": [
+  [
+   "From first principles to production, built around your own repository.",
+   "From first principles to production.\n\n> **Sources:** These are my own study notes. They review the public example code of Piyush Garg's GenAI Cohort 2.0 and add much new material. Course code is linked, not copied. Files marked **New** are my own practice scripts; the important parts are shown in the text."
+  ],
+  [
+   "Created and read back `calc.py`:\n\n```python\ndef add(a, b):\n    return a + b\n```\nfiles: calc.py",
+   "Created and read back `calc.py`:\n\n~~~python\ndef add(a, b):\n    return a + b\n~~~\nfiles: calc.py"
+  ]
+ ]
+}

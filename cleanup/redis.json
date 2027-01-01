@@ -1,0 +1,12 @@
+{
+ "handbook.md": [
+  [
+   "`CONTENT.md` (Web Dev Simplified: basics and an Express caching example) and `CONTENT2.md` (a Hindi Redis crash course with Node.js). Speech-to-text errors were corrected from context.",
+   "My own summary of two free videos: \"Redis Crash Course\" by Web Dev Simplified (the first video) and \"Redis Crash Course\" in Hindi by Piyush Garg (the second video)."
+  ],
+  [
+   "The first video says there is no way to install Redis on Windows and you must use WSL.",
+   "The first video recommends WSL on Windows."
+  ]
+ ]
+}

@@ -2,8 +2,9 @@
 // Needs Google Chrome, which draws the Mermaid diagrams. The results are saved, so the site build does not need it.
 import { mkdirSync, rmSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 import { chromium } from 'playwright-core';
+import sharp from 'sharp';
 import { ROOT, config, DOCS, cleaned, slugify, read } from './lib.mjs';
 
 const OUT = join(ROOT, 'src/content/docs');
@@ -38,10 +39,12 @@ function oneParagraphPerLine(md) {
 }
 
 // Outside code, < and ~ and __name__ are plain text in these notes.
-const plainText = line => line.split(/(`+[^`]*`+)/).map((part, i) => i % 2 ? part
+const plainText = line => line.replace(/(?<!!)\[([^\]]+)\]\((?!https?:)[^)]*\)/g, '$1').split(/(`+[^`]*`+)/).map((part, i) => i % 2 ? part
   : part.replace(/<(?=[a-zA-Z/!])/g, '&lt;').replace(/~/g, '\\~').replace(/__/g, '\\_\\_')).join('');
 
-function toWeb(md, shift, where) {
+const images = new Map();
+
+function toWeb(md, shift, where, s) {
   const out = [];
   const lines = oneParagraphPerLine(md).split('\n');
   let heading = where;
@@ -77,6 +80,13 @@ function toWeb(md, shift, where) {
       if (open) out.push(':::');
       continue;
     }
+    const pic = /^!\[([^\]]*)\]\(([^)]+)\)\s*$/.exec(line);
+    if (pic) {
+      const name = `${s.slug}/${basename(pic[2], '.png')}.webp`;
+      images.set(name, join(s.source, 'notes/figures', basename(pic[2])));
+      out.push(`@@IMAGE ${name} ${pic[1].length > 12 ? pic[1] : `Diagram: ${heading}`}@@`);
+      continue;
+    }
     const h = /^(#+) (.*)$/.exec(line);
     if (h) { heading = h[2].replace(/[`*]/g, ''); line = '#'.repeat(h[1].length - shift) + ' ' + h[2]; }
     out.push(plainText(line));
@@ -99,7 +109,7 @@ for (const s of config.subjects) {
     const title = `${s.title} ${TITLES[doc].toLowerCase()}`;
     if (doc !== 'handbook') {
       page(`${s.slug}/${doc}`, { title, description: `${title}: ${s.about}`, sidebar: { label: TITLES[doc], order: DOCS.indexOf(doc) + 1 } },
-        meta(s, doc) + toWeb(md, 0, title) + credits(s));
+        meta(s, doc) + toWeb(md, 0, title, s) + credits(s));
       continue;
     }
     // Split before "## ", but not inside a code block.
@@ -118,22 +128,28 @@ for (const s of config.subjects) {
       const path = `${s.slug}/handbook/${slugify(short)}`;
       page(path, { title: short, description: strip(simple ?? `${short}: a chapter of the ${s.title} handbook.`).slice(0, 200),
         head: [{ tag: 'title', content: `${short} | ${s.title} notes` }], sidebar: { label: name, order: i + 1 } },
-        meta(s, doc) + toWeb(text.replace(/^## .*\n/, ''), 1, name) + credits(s));
+        meta(s, doc) + toWeb(text.replace(/^## .*\n/, ''), 1, name, s) + credits(s));
       return `<li><a href="/${path}/">${name.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</a></li>`;
     });
     page(`${s.slug}/handbook/index`, { title, description: `${title}: ${s.about}`, sidebar: { label: 'Overview', order: 0 } },
-      meta(s, doc) + toWeb(intro, 0, title) + `\n## Chapters\n\n<ul class="chapters">\n${list.join('\n')}\n</ul>\n`);
+      meta(s, doc) + toWeb(intro, 0, title, s) + `\n## Chapters\n\n<ul class="chapters">\n${list.join('\n')}\n</ul>\n`);
   }
   const card = (doc, text) => `<a class="card" href="/${s.slug}/${doc}/"><strong>${TITLES[doc]}</strong><span>${text}</span></a>`;
   page(`${s.slug}/index`, { title: `${s.title} notes`, description: s.about, sidebar: { label: 'Start here', order: 0 } },
     `${s.about}\n\n<div class="cards">\n${card('handbook', 'Learn the topic from the start')}\n${card('visual', 'Diagrams in the same order')}\n${card('interview', 'Questions with short spoken answers')}\n${card('cheatsheet', 'Quick revision')}\n</div>\n${credits(s)}`);
 }
 
+// One question at a time on the home page, taken from the interview guides
+const questions = config.subjects.flatMap(s => [...cleaned(s, 'interview').matchAll(/^### (?:[\d.]+\.? )?(.+\?)\n(?:(?!^#)[^\n]*\n){0,4}?\*\*(?:Say|Spoken):\*\* (.+)$/gm)]
+  .map(m => [s.title, `/${s.slug}/interview/`, strip(m[1]), strip(m[2])]));
+writeFileSync(join(ROOT, 'public/questions.json'), JSON.stringify(questions));
+
 // Home page
 const areas = [...new Set(config.subjects.map(s => s.area))];
-page('index', { title: 'Backend notes', description: 'Handbooks, interview questions, diagrams and cheat sheets for backend and AI development.', template: 'splash',
-  head: [{ tag: 'title', content: 'Backend notes: handbooks, interview questions and cheat sheets' }] },
+page('index', { title: 'Backend Concepts at a Glance', description: 'Handbooks, interview questions, diagrams and cheat sheets for backend and AI development.', template: 'splash',
+  head: [{ tag: 'title', content: 'Backend Concepts at a Glance: handbooks, interview questions and cheat sheets' }] },
   `<p class="lead">Handbooks, interview questions, diagrams and cheat sheets for backend and AI development.</p>\n\n` +
+  `## Test yourself\n\n<div class="quiz" id="quiz" data-pagefind-ignore>\n<p class="quiz-subject">${questions.length} interview questions</p>\n<p class="quiz-question">Answer aloud, then compare.</p>\n<div class="quiz-answer" aria-live="polite" hidden></div>\n<div class="quiz-buttons"><button type="button" data-quiz="show" hidden>Show the answer</button><button type="button" data-quiz="next">Give me a question</button></div>\n</div>\n\n` +
   areas.map(a => `## ${a}\n\n<div class="cards">\n${config.subjects.filter(s => s.area === a).map(s => `<a class="card" href="/${s.slug}/"><strong>${s.title}</strong><span>${s.about}</span></a>`).join('\n')}\n</div>\n`).join('\n') +
   `\n## Revise quickly\n\n<div class="chips">\n${config.subjects.map(s => `<a href="/${s.slug}/cheatsheet/">${s.title} cheat sheet</a>`).join('\n')}\n</div>\n\n<p class="built-by"><a href="${config.portfolio}">Built by the author of this portfolio →</a></p>\n`);
 
@@ -166,6 +182,13 @@ if (missing.length) {
   await browser.close();
 }
 
+for (const [name, file] of images) {
+  const out = join(ROOT, 'public/img', name);
+  mkdirSync(join(out, '..'), { recursive: true });
+  const info = existsSync(out) ? await sharp(out).metadata() : await sharp(file).resize({ width: 1400, withoutEnlargement: true }).webp({ quality: 88 }).toFile(out);
+  images.set(name, [info.width, info.height]);
+}
+
 const yaml = o => Object.entries(o).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');
 for (const { path, front, body } of pages) {
   const file = join(OUT, `${path}.md`);
@@ -176,6 +199,10 @@ for (const { path, front, body } of pages) {
     const label = `Diagram: ${name}`.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
     return `<div class="diagram" data-pagefind-ignore tabindex="0" role="group" aria-label="${label}" style="--w:${width}px">${svg}</div>`;
   });
-  writeFileSync(file, `---\n${yaml(front)}\n---\n\n${text}`);
+  const page = text.replace(/^@@IMAGE (\S+) (.*)@@$/gm, (_, name, alt) => {
+    const [w, h] = images.get(name);
+    return `<div class="figure-wrap"><img class="figure" src="/img/${name}" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${alt.replace(/[`*]/g, '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')}"></div>`;
+  });
+  writeFileSync(file, `---\n${yaml(front)}\n---\n\n${page}`);
 }
-console.log(`${pages.length} pages, ${diagrams.size} diagrams (${missing.length} drawn now)`);
+console.log(`${pages.length} pages, ${diagrams.size} diagrams (${missing.length} drawn now), ${images.size} images, ${questions.length} questions`);

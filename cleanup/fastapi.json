@@ -1,0 +1,190 @@
+{
+ "linkBase": "https://github.com/codingwithroby/fastapi-the-complete-course/blob/main/",
+ "links": [
+  {
+   "id": "d75270afbd02",
+   "file": "Project 1/books.py"
+  },
+  {
+   "id": "aca010f0ec22",
+   "file": "Project 1/books.py"
+  },
+  {
+   "id": "7d89f0725101",
+   "file": "Project 2/books2.py"
+  },
+  {
+   "id": "060cb36e429f",
+   "file": "Project 2/books2.py"
+  },
+  {
+   "id": "baba4e9f4877",
+   "file": "Project 5/TodoApp/routers/todos.py"
+  },
+  {
+   "id": "a28f38a42667",
+   "file": "Project 1/books.py"
+  },
+  {
+   "id": "14ce7e1b0c07",
+   "file": "Project 2/books2.py"
+  },
+  {
+   "id": "7e7f9abdacae",
+   "file": "Project 2/books2.py"
+  },
+  {
+   "id": "093252907007",
+   "file": "Project 3.5/TodoApp/routers/users.py"
+  },
+  {
+   "id": "9fdbeb277b8e",
+   "file": "Project 5/TodoApp/routers/todos.py"
+  },
+  {
+   "id": "0b8dbdc9f0f8",
+   "file": "Project 4/TodoApp/routers/auth.py"
+  },
+  {
+   "id": "cd11ad0a6850",
+   "file": "Project 5/TodoApp/routers/todos.py"
+  },
+  {
+   "id": "155818ce854f",
+   "file": "Project 5/TodoApp/main.py"
+  },
+  {
+   "id": "a6270df0578b",
+   "file": "Database Scripts/PostgreSQLScript.sql"
+  },
+  {
+   "id": "16f3bca121ae",
+   "file": "Project 3/TodoApp/database.py"
+  },
+  {
+   "id": "2627034ed8c6",
+   "file": "Project 4/TodoApp/models.py"
+  },
+  {
+   "id": "08ff61653f02",
+   "file": "Project 3.5/TodoApp/alembic/versions/aeff25f89db0_create_phone_number_for_user_col.py"
+  },
+  {
+   "id": "0d5b06ad9803",
+   "file": "Project 3.5/TodoApp/alembic/versions/aeff25f89db0_create_phone_number_for_user_col.py"
+  },
+  {
+   "id": "ce2d5af89f4e",
+   "file": "Project 4/TodoApp/routers/auth.py"
+  },
+  {
+   "id": "1d31bee314fd",
+   "file": "Project 5/TodoApp/routers/admin.py"
+  },
+  {
+   "id": "bed98f72cc15",
+   "file": "Project 4/TodoApp/test/utils.py"
+  },
+  {
+   "id": "34561e660af8",
+   "file": "Project 4/TodoApp/main.py"
+  },
+  {
+   "id": "12b704d5dbea",
+   "file": "Project 5/TodoApp/routers/todos.py"
+  }
+ ],
+ "rules": [
+  [
+   "Slide numbers refer to your PDF\\.",
+   "",
+   "Slide numbers refer to the course slides, which are not included here."
+  ],
+  [
+   "is copied unchanged from your repository",
+   "",
+   "is the original course code, linked and not copied"
+  ],
+  [
+   "\\bYour Project (\\d)",
+   "",
+   "The course's Project $1"
+  ],
+  [
+   "Your `requirements\\.txt`",
+   "",
+   "The course's `requirements.txt`"
+  ],
+  [
+   "Your course repository",
+   "",
+   "The course repository"
+  ],
+  [
+   "\\bYour Eraser board\\b",
+   "",
+   "The course board"
+  ],
+  [
+   "\\byour Eraser board\\b",
+   "",
+   "the course board"
+  ],
+  [
+   "\\bYour (?:own )?repository and slides\\b",
+   "",
+   "The course code and slides"
+  ],
+  [
+   "\\byour (?:own )?repository and slides\\b",
+   "",
+   "the course code and slides"
+  ],
+  [
+   "\\bYour slides\\b",
+   "",
+   "The course slides"
+  ],
+  [
+   "\\byour slides\\b",
+   "",
+   "the course slides"
+  ],
+  [
+   "\\bYour (?:own )?repository\\b",
+   "",
+   "The course repository"
+  ],
+  [
+   "\\byour (?:own )?repository\\b",
+   "",
+   "the course repository"
+  ],
+  [
+   "\\byour repo\\b",
+   "",
+   "the course code"
+  ],
+  [
+   "\\byour board\\b",
+   "",
+   "the course board"
+  ],
+  [
+   "\\bYour board\\b",
+   "",
+   "The course board"
+  ]
+ ],
+ "cut": {
+  "interview.md": [
+   "### 1.8 Talking about your project"
+  ]
+ },
+ "handbook.md": [
+  [
+   "From HTTP basics to production and AI backends, in 22 chapters.",
+   "From HTTP basics to production and AI backends, in 22 chapters.\n\n> **Sources:** These are my own study notes. They follow the order of \"FastAPI: The Complete Course\" by Eric Roby and review its public example code. Course code is linked, not copied. Everything else was written and tested separately."
+  ]
+ ]
+}

@@ -17,6 +17,8 @@ for (const f of files) {
   for (const p of new Set(findPrivate(shown))) problems.push(`${name}: ${p}`);
 }
 for (const [name, text] of Object.entries(html)) {
+  const shown = text.replace(/<(pre|code|script|style|svg)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, '\n');
+  for (const [raw] of shown.matchAll(/^\s*(?:#{2,6} \S|:::|@@|```).{0,60}/gm)) problems.push(`${name}: raw Markdown on the page: ${raw.trim()}`);
   for (const [, href] of text.matchAll(/href="(\/[^"#?]*)/g)) {
     if (href.startsWith(config.pdfBase + '/')) { if (!existsSync(join(ROOT, 'public', href))) problems.push(`${name}: PDF is missing: ${href}`); continue; }
     if (!existsSync(join(DIST, href, href.endsWith('/') ? 'index.html' : ''))) problems.push(`${name}: broken link ${href}`);
@@ -36,13 +38,15 @@ for (const s of config.subjects) for (const doc of DOCS) {
   const pairs = {
     diagrams: [diagrams, count(web, /class="diagram"/g)],
     'code blocks': [blocks.length - diagrams + splits, count(web, /<pre/g)],
+    images: [count(prose, /^!\[/gm), count(web, /class="figure"/g)],
     tables: [count(prose, /^\|[ :|-]+\|$/gm), count(web, /<table/g)],
   };
   for (const [what, [a, b]] of Object.entries(pairs)) if (a !== b) problems.push(`${s.slug}/${doc}: ${a} ${what} in the notes, ${b} on the site`);
   let lines = 0;
-  const wanted = [...prose.split('\n'), ...blocks.filter(b => b[1].trim() !== 'mermaid').flatMap(b => b[2].split('\n').filter(l => l !== '====='))];
-  for (const line of wanted) for (const part of line.startsWith('|') ? line.replace(/\\\|/g, ' ').split('|') : [line]) {
-    const plain = letters(part.replace(/^#+ (\d+\.(?= ))?/, '').replace(/^> \*\*Added:\*\*/, '').replace(/\]\([^)]*\)/g, '').replace(/^(\s*)\d+\. /, ''));
+  const wanted = [...prose.replace(/\]\(([^)]*)\)/g, ']').split('\n'), ...blocks.filter(b => b[1].trim() !== 'mermaid').flatMap(b => b[2].split('\n').filter(l => l !== '====='))];
+  for (const line of wanted.filter(l => !l.startsWith('![')))
+    for (const part of line.startsWith('|') ? line.replace(/\\\|/g, ' ').split('|') : [line]) {
+    const plain = letters(part.replace(/^#+ (\d+\.(?= ))?/, '').replace(/^> \*\*Added:\*\*/, '').replace(/^(\s*)\d+\. /, ''));
     if (!plain) continue;
     lines++;
     if (!text.includes(plain)) problems.push(`${s.slug}/${doc}: text not on the site: ${part.trim().slice(0, 90)}`);

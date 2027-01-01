@@ -1,0 +1,51 @@
+{
+ "rules": [],
+ "cut": {
+  "handbook.md": [
+   "### 22.3 Where each course doc is covered",
+   "## 23. The video course, chapter by chapter"
+  ]
+ },
+ "handbook.md": [
+  [
+   "Examples use the TechBazaar schema from `sql-cc`.",
+   "Examples use the TechBazaar sample shop from the public `sql-cc` repository."
+  ],
+  [
+   "> Sources: the Hindi video course, `sql-cc/notes.sql` and `Mysql-course/docs/`, plus added explanation. For a chapter-by-chapter walk through the video with timestamps, see chapter 23. Parts marked **Bonus**, and sections 15–22, go beyond the `sql-cc` course.",
+   "> **Sources:** My own summary of the Chai aur Code SQL course (Hindi), the public `sql-cc` data and the MIT-licensed `Mysql-course` documents, plus added explanation. Parts marked **Bonus**, and sections 15–22, go beyond the video course."
+  ],
+  [
+   "Sections 15–22 go beyond the `sql-cc` video. They cover `Mysql-course/docs/` in PostgreSQL, with MySQL differences noted.",
+   "Sections 15–22 go beyond the video course. They cover the `Mysql-course` topics in PostgreSQL, with MySQL differences noted."
+  ],
+  [
+   "### 22.4 What to learn next",
+   "### 22.3 What to learn next"
+  ],
+  [
+   "## 24. Sources and limits",
+   "## 23. Sources and limits"
+  ],
+  [
+   "- The Chai aur Code SQL video course (Hindi); a walk through it is in chapter 23. Its timestamps were not checked again.",
+   "- The Chai aur Code SQL video course (Hindi)."
+  ],
+  [
+   "- `Mysql-course`: 14 documents and 221 practice problems, all in the practice workbook.",
+   "- `Mysql-course` by Vivek Pandey: 14 documents and 221 practice problems."
+  ]
+ ],
+ "interview.md": [
+  [
+   "File references are under `Mysql-course/`.",
+   "File and question numbers refer to the public [Mysql-course repository](https://github.com/vivekpandey76/Mysql-course)."
+  ]
+ ],
+ "visual.md": [
+  [
+   "After `bonus-problems/set-01-rolling-sum-pattern.md`.",
+   "Based on the rolling sum pattern in the public `Mysql-course` repository."
+  ]
+ ]
+}

@@ -8,8 +8,9 @@ export default defineConfig({
   site,
   trailingSlash: 'always',
   integrations: [starlight({
-    title: 'Backend notes',
+    title: 'Backend Concepts at a Glance',
     customCss: ['@fontsource-variable/inter', '@fontsource/ibm-plex-mono', './src/styles/site.css'],
+    head: [{ tag: 'script', attrs: { src: '/quiz.js', defer: true } }],
     credits: false,
     lastUpdated: false,
     expressiveCode: { themes: ['github-dark-default', 'github-light-default'], styleOverrides: { borderRadius: '10px' } },
