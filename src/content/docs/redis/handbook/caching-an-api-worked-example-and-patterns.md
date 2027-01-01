@@ -1,9 +1,11 @@
 ---
 title: "Caching an API: worked example and patterns"
 description: "Our server asks another website for a big list every single time. That is slow."
-head: [{"tag":"title","content":"Caching an API: worked example and patterns | Redis notes"}]
+head: [{"tag":"title","content":"Caching an API: worked example and patterns | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"16. Caching an API: worked example and patterns","order":16}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -182,6 +184,8 @@ Delete **after** the database write, and keep a TTL as a safety net. A read that
 **If Redis is down**, a cache should not take the app with it: catch the error, use a short timeout and fall back to the database. The programs above do not do this.
 
 **Do not cache** data that must always be exact (a bank balance at payment time), and never use a key without the user ID for private data.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

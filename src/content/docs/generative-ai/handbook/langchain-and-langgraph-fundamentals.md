@@ -1,9 +1,11 @@
 ---
 title: "LangChain and LangGraph Fundamentals"
 description: "LangChain and LangGraph Fundamentals: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"LangChain and LangGraph Fundamentals | Generative AI notes"}]
+head: [{"tag":"title","content":"LangChain and LangGraph Fundamentals | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"8. LangChain and LangGraph Fundamentals","order":9}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -441,6 +443,8 @@ def chat(state):
 | `graphs.py`, all four parts | **Executed and verified** |
 | LCEL snippet, component table, exercise solutions | **Reviewed but not executed** |
 | Subgraphs, multi-agent, stream mode `messages`, alternatives | **Documentation-based or general knowledge; not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

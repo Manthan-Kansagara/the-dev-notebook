@@ -1,9 +1,11 @@
 ---
 title: "Hashes"
 description: "A small form with labelled fields: name, brand, price."
-head: [{"tag":"title","content":"Hashes | Redis notes"}]
+head: [{"tag":"title","content":"Hashes | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"8. Hashes","order":8}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -81,6 +83,8 @@ An expiry set with `EXPIRE` covers the **whole** hash. Redis 7.4 added per-field
 
 `HMSET`, seen in older tutorials, is deprecated; `HSET` takes many fields.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

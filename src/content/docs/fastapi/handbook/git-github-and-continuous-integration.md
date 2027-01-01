@@ -1,9 +1,11 @@
 ---
 title: "Git, GitHub and Continuous Integration"
 description: "Git, GitHub and Continuous Integration: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Git, GitHub and Continuous Integration | FastAPI notes"}]
+head: [{"tag":"title","content":"Git, GitHub and Continuous Integration | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"19. Git, GitHub and Continuous Integration","order":20}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -313,6 +315,8 @@ Solutions 1 to 4 follow standard Git behaviour; 5 and 6 were not run.
 - [actions/checkout releases](https://github.com/actions/checkout/releases)
 - [actions/setup-python releases](https://github.com/actions/setup-python/releases)
 - [Ruff](https://docs.astral.sh/ruff/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

@@ -1,9 +1,11 @@
 ---
 title: "Sorted sets"
 description: "A leaderboard that keeps itself in order."
-head: [{"tag":"title","content":"Sorted sets | Redis notes"}]
+head: [{"tag":"title","content":"Sorted sets | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"9. Sorted sets","order":9}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -64,6 +66,8 @@ The video reads the reply of `ZRANK` as Piyush's "score". `ZRANK` returns the **
 | `ZPOPMIN` / `ZPOPMAX` | Take the lowest / highest |
 
 Uses: leaderboards, priority job queues, "top 10" lists and sliding-window rate limits.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

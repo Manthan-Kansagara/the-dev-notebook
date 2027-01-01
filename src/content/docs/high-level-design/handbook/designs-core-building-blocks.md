@@ -1,9 +1,11 @@
 ---
 title: "Designs: core building blocks"
 description: "A cloakroom for web addresses. You hand over a long coat and get a small numbered token; anyone who shows the token gets that coat."
-head: [{"tag":"title","content":"Designs: core building blocks | High Level Design notes"}]
+head: [{"tag":"title","content":"Designs: core building blocks | High Level Design notes"},{"tag":"style","content":"html:root{--hue:15}"}]
 sidebar: {"label":"7. Designs: core building blocks","order":7}
 ---
+
+<nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -287,10 +289,10 @@ Eight characters give 62^8, about 2.2 × 10^14 keys. Against 1.8 billion pastes,
 
 **Trap:** Unlisted is not private, so real secrecy needs an access check or client-side encryption. A paste can also attack your own site: serve it as `text/plain` with `nosniff` from a separate domain, and scan for malware and leaked passwords.
 
-*Sources: `23-url-shortener.md`, `24-key-value-store.md`, `25-rate-limiter.md`, `26-search-autocomplete.md`, `27-notification-system.md`, `28-pastebin.md`.*
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen and [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
+**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen, [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny, and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
 
 </div>

@@ -1,9 +1,11 @@
 ---
 title: "Debugging containers"
 description: "Logs are the container's diary."
-head: [{"tag":"title","content":"Debugging containers | Docker notes"}]
+head: [{"tag":"title","content":"Debugging containers | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"6. Debugging containers","order":6}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -48,6 +50,8 @@ docker stats                  # live CPU and memory
 :::caution[Good to know]{icon="add-document"}
 `run` creates a new container every time, `start` reuses one, and `exec` enters one that is already running. Running `docker run` repeatedly is why old containers pile up.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

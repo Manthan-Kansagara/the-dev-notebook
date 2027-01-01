@@ -1,9 +1,11 @@
 ---
 title: "Geospatial"
 description: "Save places on a map and ask \"what is within 5 km of me?\""
-head: [{"tag":"title","content":"Geospatial | Redis notes"}]
+head: [{"tag":"title","content":"Geospatial | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"11. Geospatial","order":11}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -50,6 +52,8 @@ The video first says latitude then longitude, then corrects itself: it is **long
 | `GEODIST key a b km` | Distance between two members |
 | `GEOPOS key member` | Its coordinates |
 | `ZREM key member` | Remove a place |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

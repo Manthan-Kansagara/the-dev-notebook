@@ -1,0 +1,27 @@
+[
+ [
+  "^\\*{1,2}(?:Sources|Source files):(?:\\*\\*)? `[\\w./-]+\\.md`(?:(?:, | and )`[^`]+`)*\\.?(?: (?:Examples?|Runnable code): `[^`]+`(?:(?:, | and )`[^`]+`)*\\.?)?\\*?[ ]?",
+  "m",
+  ""
+ ],
+ [
+  "Every program in `examples/` was run and its output is real\\.",
+  "",
+  "The full programs were run and their output is real."
+ ],
+ [
+  "The programs in `examples/` were run and their output is real\\.",
+  "",
+  "The full programs were run and their output is real."
+ ],
+ [
+  "`examples/(?:[\\w.-]+/)*([\\w.-]+\\.\\w+)`",
+  "",
+  "`$1`"
+ ],
+ [
+  "^```(\\w+) examples/",
+  "m",
+  "```$1 "
+ ]
+]

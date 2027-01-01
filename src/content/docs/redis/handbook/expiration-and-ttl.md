@@ -1,9 +1,11 @@
 ---
 title: "Expiration and TTL"
 description: "A cached copy gets old. Put an expiry date on it, like on milk."
-head: [{"tag":"title","content":"Expiration and TTL | Redis notes"}]
+head: [{"tag":"title","content":"Expiration and TTL | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"5. Expiration and TTL","order":5}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -79,6 +81,8 @@ OK
 127.0.0.1:6379> TTL name
 (integer) -1
 ```
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

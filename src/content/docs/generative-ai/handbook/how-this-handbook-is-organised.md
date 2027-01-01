@@ -1,9 +1,11 @@
 ---
 title: "How this handbook is organised"
 description: "How this handbook is organised: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"How this handbook is organised | Generative AI notes"}]
+head: [{"tag":"title","content":"How this handbook is organised | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"How this handbook is organised","order":1}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -41,6 +43,8 @@ Four parts hold 16 chapters. Read them in order: each one builds on the earlier 
 **Source labels. [Repo]** the course repository, **[Board]** the course board, **[Added]** new material. Code is **Original**, **Corrected** or **New**.
 
 **Verification.** Each chapter ends with what was and was not run. Appendix A holds the output of every chapter example, run again for this handbook.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

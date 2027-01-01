@@ -1,9 +1,11 @@
 ---
 title: "SQLAlchemy 2.x with FastAPI"
 description: "SQLAlchemy 2.x with FastAPI: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"SQLAlchemy 2.x with FastAPI | FastAPI notes"}]
+head: [{"tag":"title","content":"SQLAlchemy 2.x with FastAPI | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"9. SQLAlchemy 2.x with FastAPI","order":10}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -639,6 +641,8 @@ These solutions were reviewed, not run.
 - [SQLAlchemy 2.1 migration guide](https://docs.sqlalchemy.org/en/21/changelog/migration_21.html)
 - [SQLAlchemy asyncio](https://docs.sqlalchemy.org/en/21/orm/extensions/asyncio.html)
 - [FastAPI: SQL databases](https://fastapi.tiangolo.com/tutorial/sql-databases/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

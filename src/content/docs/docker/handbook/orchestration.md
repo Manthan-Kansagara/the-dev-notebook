@@ -1,9 +1,11 @@
 ---
 title: "Orchestration"
 description: "With a thousand containers you need a manager who restarts the fallen and adds helpers when it gets busy."
-head: [{"tag":"title","content":"Orchestration | Docker notes"}]
+head: [{"tag":"title","content":"Orchestration | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"15. Orchestration","order":15}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -65,6 +67,8 @@ Kubernetes removed direct Docker Engine support (dockershim) in 1.24 and typical
 | Swarm | Easy | Simple clusters |
 | Kubernetes | Harder | Huge ecosystem, autoscaling, all clouds |
 | Apache Mesos | Hard | Retired project; historical only |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

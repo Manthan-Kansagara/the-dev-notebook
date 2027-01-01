@@ -1,7 +1,7 @@
 // Fails the build when something from the notes is missing on the site, a link is broken or private text is found.
 import { readdirSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { ROOT, config, DOCS, cleaned, findPrivate, read } from './lib.mjs';
+import { ROOT, config, docsOf, cleaned, findPrivate, read } from './lib.mjs';
 
 const DIST = join(ROOT, 'dist');
 const files = readdirSync(DIST, { recursive: true }).map(f => join(DIST, f)).filter(f => /\.(html|js|xml|txt|json|css)$/.test(f));
@@ -19,13 +19,13 @@ for (const f of files) {
 for (const [name, text] of Object.entries(html)) {
   const shown = text.replace(/<(pre|code|script|style|svg)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, '\n');
   for (const [raw] of shown.matchAll(/^\s*(?:#{2,6} \S|:::|@@|```).{0,60}/gm)) problems.push(`${name}: raw Markdown on the page: ${raw.trim()}`);
-  for (const [, href] of text.matchAll(/href="(\/[^"#?]*)/g)) {
+  for (const [, href] of text.replace(/<pre[\s\S]*?<\/pre>/g, '').matchAll(/href="(\/[^"#?]*)/g)) {
     if (href.startsWith(config.pdfBase + '/')) { if (!existsSync(join(ROOT, 'public', href))) problems.push(`${name}: PDF is missing: ${href}`); continue; }
     if (!existsSync(join(DIST, href, href.endsWith('/') ? 'index.html' : ''))) problems.push(`${name}: broken link ${href}`);
   }
 }
 const count = (s, re) => (s.match(re) ?? []).length;
-for (const s of config.subjects) for (const doc of DOCS) {
+for (const s of config.subjects) for (const doc of docsOf(s)) {
   const md = cleaned(s, doc);
   const mains = Object.entries(html).filter(([n]) => n.startsWith(`${s.slug}/${doc}/`))
     .map(([, t]) => t.slice(t.indexOf('<main'), t.indexOf('</main>')));
@@ -46,7 +46,7 @@ for (const s of config.subjects) for (const doc of DOCS) {
   const wanted = [...prose.replace(/\]\(([^)]*)\)/g, ']').split('\n'), ...blocks.filter(b => b[1].trim() !== 'mermaid').flatMap(b => b[2].split('\n').filter(l => l !== '====='))];
   for (const line of wanted.filter(l => !l.startsWith('![')))
     for (const part of line.startsWith('|') ? line.replace(/\\\|/g, ' ').split('|') : [line]) {
-    const plain = letters(part.replace(/^#+ (\d+\.(?= ))?/, '').replace(/^> \*\*Added:\*\*/, '').replace(/^(\s*)\d+\. /, ''));
+    const plain = letters(part.replace(/^#+ (\d+\.(?= ))?/, '').replace(/^> \*\*Added:\*\*/, '').replace(/^((?:> ?)?\s*)\d+\. /, '').replace(/^(?:# )?file: /, ''));
     if (!plain) continue;
     lines++;
     if (!text.includes(plain)) problems.push(`${s.slug}/${doc}: text not on the site: ${part.trim().slice(0, 90)}`);
@@ -54,5 +54,5 @@ for (const s of config.subjects) for (const doc of DOCS) {
   console.log(`${s.slug}/${doc}: ${lines} lines, ${Object.entries(pairs).map(([k, v]) => `${v[1]} ${k}`).join(', ')}`);
 }
 if (process.argv.includes('--release') && !config.pdfBase.startsWith('https://')) problems.push('pdfBase in subjects.json must be the public download address');
-console.log(problems.length ? `${problems.length} problem(s):\n  ${problems.slice(0, 40).join('\n  ')}` : `All checks passed: ${Object.keys(html).length} pages`);
+console.log(problems.length ? `${problems.length} problem(s):\n  ${problems.slice(0, process.argv.includes("--all") ? undefined : 40).join('\n  ')}` : `All checks passed: ${Object.keys(html).length} pages`);
 process.exit(problems.length ? 1 : 0);

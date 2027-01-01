@@ -1,9 +1,11 @@
 ---
 title: "Generative AI and LLM Fundamentals"
 description: "Generative AI and LLM Fundamentals: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Generative AI and LLM Fundamentals | Generative AI notes"}]
+head: [{"tag":"title","content":"Generative AI and LLM Fundamentals | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"1. Generative AI and LLM Fundamentals","order":2}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -825,6 +827,8 @@ response.output_text, response.status, response.usage
 **Not covered here, and where it goes:** API keys, streaming and errors (Chapter 2); prompting (Chapter 3); embeddings in depth (Chapter 4).
 
 **Board reading note.** The board was read on screen. Printed text was legible; some handwritten sketches were not, and nothing in this chapter depends on guessing them.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

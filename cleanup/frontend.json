@@ -1,0 +1,45 @@
+{
+ "rules": [
+  [
+   "Course code used by the notes is in `[^`]+`: `js-hindi-youtube`, `typescript-youtube-22` and `chai-aur-react`\\.",
+   "",
+   "Course code: [js-hindi-youtube](https://github.com/hiteshchoudhary/js-hindi-youtube), [typescript-youtube-22](https://github.com/hiteshchoudhary/typescript-youtube-22) and [chai-aur-react](https://github.com/hiteshchoudhary/chai-aur-react)."
+  ],
+  [
+   "\\| No\\. \\| Topic \\| File in `[^`]+` \\| Origin \\| Chapter \\|\\n\\|---\\|---\\|---\\|---\\|---\\|",
+   "",
+   "| No. | Topic | Origin | Chapter |\n|---|---|---|---|"
+  ],
+  [
+   "28 chapters of notes in `[^`]+`: JavaScript, TypeScript, React, Vite and TanStack Query\\. This handbook condenses them; the long versions stay useful for details\\. The last section lists every source file\\.",
+   "",
+   "My own notes on the JavaScript, TypeScript and React courses by Hitesh Choudhary, plus Vite and TanStack Query from their documentation. The last section lists every topic."
+  ],
+  [
+   "^\\| (\\d+) \\| (.*?) \\| `0[^`]*` \\| (.*?) \\| (.*?) \\|$",
+   "m",
+   "| $1 | $2 | $3 | $4 |"
+  ],
+  [
+   " See `examples/06-vite/`\\.",
+   "",
+   ""
+  ],
+  [
+   " Code is in `examples/02-js-browser-async/`\\.",
+   "",
+   ""
+  ],
+  [
+   "^`examples/07-tanstack-query/` has a tiny teaching cache\\.$",
+   "m",
+   ""
+  ],
+  [
+   " in `examples/05-react-apps/`",
+   "",
+   ""
+  ]
+ ],
+ "handbook.md": []
+}

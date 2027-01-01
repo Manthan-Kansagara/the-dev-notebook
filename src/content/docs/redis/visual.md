@@ -2,7 +2,10 @@
 title: "Redis visual guide"
 description: "Redis visual guide: Data types, expiry, caching patterns and production topics."
 sidebar: {"label":"Visual guide","order":3}
+head: [{"tag":"style","content":"html:root{--hue:60}"}]
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/" aria-current="true">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 

@@ -1,9 +1,11 @@
 ---
 title: "Background Jobs, Caching and Scaling"
 description: "Background Jobs, Caching and Scaling: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Background Jobs, Caching and Scaling | FastAPI notes"}]
+head: [{"tag":"title","content":"Background Jobs, Caching and Scaling | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"18. Background Jobs, Caching and Scaling","order":19}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -446,6 +448,8 @@ These solutions were not run.
 - [redis-py](https://redis.readthedocs.io/)
 - [Celery](https://docs.celeryq.dev/)
 - [PostgreSQL: SELECT locking clause](https://www.postgresql.org/docs/current/sql-select.html)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

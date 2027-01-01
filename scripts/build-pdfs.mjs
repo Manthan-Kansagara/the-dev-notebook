@@ -5,7 +5,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { join } from 'node:path';
 import { PDFDocument } from 'pdf-lib';
-import { ROOT, config, DOCS, cleaned, findPrivate, read } from './lib.mjs';
+import { ROOT, config, docsOf, cleaned, findPrivate, read } from './lib.mjs';
 
 const only = process.argv.slice(2);
 mkdirSync(join(ROOT, 'public/pdf'), { recursive: true });
@@ -13,7 +13,7 @@ const queue = config.subjects.filter(s => !only.length || only.includes(s.slug))
 async function build(s) {
   const notes = join(ROOT, '.pdf-work', s.slug, 'notes'), from = join(s.source, 'notes');
   mkdirSync(join(notes, 'pdf-design'), { recursive: true });
-  for (const d of DOCS) writeFileSync(join(notes, `${d}.md`), cleaned(s, d));
+  for (const d of docsOf(s)) writeFileSync(join(notes, `${d}.md`), cleaned(s, d));
   for (const f of ['build.mjs', 'style.css']) cpSync(join(from, 'pdf-design', f), join(notes, 'pdf-design', f));
   for (const f of ['tools/mermaid.min.js', 'figures', 'images']) if (existsSync(join(from, f))) cpSync(join(from, f), join(notes, f), { recursive: true });
   // Titles and cover texts of the newer design.

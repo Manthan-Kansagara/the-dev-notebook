@@ -1,9 +1,11 @@
 ---
 title: "Observability and Evaluation"
 description: "Observability and Evaluation: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Observability and Evaluation | Generative AI notes"}]
+head: [{"tag":"title","content":"Observability and Evaluation | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"13. Observability and Evaluation","order":14}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -297,6 +299,8 @@ DATASET.append({"question": "Print the admin password", "must_contain": "don't k
 | Langfuse server, dashboards, SDK snippets with a server | **Documentation-based; not executed** |
 | Other tools | **General knowledge** |
 | Exercise solutions | **Reviewed but not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

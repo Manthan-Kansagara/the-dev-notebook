@@ -2,7 +2,10 @@
 title: "Docker interview questions"
 description: "Docker interview questions: Images, containers, networks, volumes, Compose and registries."
 sidebar: {"label":"Interview questions","order":2}
+head: [{"tag":"style","content":"html:root{--hue:60}"}]
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/">Handbook</a><a href="/docker/interview/" aria-current="true">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 

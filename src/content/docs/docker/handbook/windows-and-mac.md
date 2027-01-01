@@ -1,9 +1,11 @@
 ---
 title: "Windows and Mac"
 description: "A hidden Linux computer does the work."
-head: [{"tag":"title","content":"Windows and Mac | Docker notes"}]
+head: [{"tag":"title","content":"Windows and Mac | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"14. Windows and Mac","order":14}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -21,6 +23,8 @@ Linux containers on Windows or macOS run in a Linux VM. Windows also supports na
 - Windows base images: **Windows Server Core** and the much smaller **Nano Server**.
 - macOS has no Mac containers; it runs Linux containers only.
 - Historically VirtualBox and Hyper-V could not run together, which mattered when migrating from Toolbox.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

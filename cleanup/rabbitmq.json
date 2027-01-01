@@ -1,0 +1,27 @@
+{
+ "rules": [
+  [
+   " The full programs are in `examples/`\\.",
+   "",
+   ""
+  ]
+ ],
+ "handbook.md": [
+  [
+   "video 1, \"RabbitMQ vs",
+   "My own summary of video 1, \"RabbitMQ vs"
+  ],
+  [
+   " Both were read from their auto-generated subtitles, and speech-to-text errors were corrected from context.",
+   ""
+  ],
+  [
+   "where the programs in `examples/` were run",
+   "where the full programs were run"
+  ],
+  [
+   "The subtitles say \"craft mode\" and \"deprecated\": it is",
+   "The correct name is"
+  ]
+ ]
+}

@@ -1,9 +1,11 @@
 ---
 title: "LLM APIs with FastAPI"
 description: "LLM APIs with FastAPI: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"LLM APIs with FastAPI | FastAPI notes"}]
+head: [{"tag":"title","content":"LLM APIs with FastAPI | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"21. LLM APIs with FastAPI","order":22}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -581,6 +583,8 @@ These solutions were not run.
 - [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
 - [Errors](https://platform.claude.com/docs/en/api/errors)
 - [OWASP Top 10 for LLM applications](https://genai.owasp.org/llm-top-10/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

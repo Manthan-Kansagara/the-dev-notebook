@@ -1,9 +1,11 @@
 ---
 title: "Installing and connecting"
 description: "Redis is made for Linux. On Windows, run it inside Docker or inside Linux (WSL)."
-head: [{"tag":"title","content":"Installing and connecting | Redis notes"}]
+head: [{"tag":"title","content":"Installing and connecting | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"2. Installing and connecting","order":2}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -97,6 +99,8 @@ Open `http://localhost:8001`, accept the terms, and you can browse keys, edit va
 :::caution[Good to know]{icon="add-document"}
 Redis Stack has been folded into **Redis 8** (Redis Open Source), so for new work use the `redis:8` image and run Redis Insight separately (`redis/redis-insight`, port 5540). These GUI images were not run for these notes. The video advises against relying on a GUI: in production you usually have only the terminal.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

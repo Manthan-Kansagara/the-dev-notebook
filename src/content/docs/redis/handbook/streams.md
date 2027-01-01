@@ -1,9 +1,11 @@
 ---
 title: "Streams"
 description: "A diary where new lines are only added at the bottom, each stamped with the time."
-head: [{"tag":"title","content":"Streams | Redis notes"}]
+head: [{"tag":"title","content":"Streams | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"10. Streams","order":10}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -69,6 +71,8 @@ XAUTOCLAIM temperatures:us-ny:10007 savers worker-2 60000 0   # take over stale 
 ```
 
 (`XAUTOCLAIM` was not run for these notes.)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

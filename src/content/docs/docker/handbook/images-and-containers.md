@@ -1,9 +1,11 @@
 ---
 title: "Images and containers"
 description: "An image is a recipe card frozen into a kit. A container is the dish being cooked from it. One kit can make many dishes."
-head: [{"tag":"title","content":"Images and containers | Docker notes"}]
+head: [{"tag":"title","content":"Images and containers | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"2. Images and containers","order":2}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -63,6 +65,8 @@ The image is a printed book you may not write in. Each reader gets sticky notes.
 :::caution[Good to know]{icon="add-document"}
 Stopping and starting the **same** container keeps its writable layer. Data is lost when the container is **removed** (`docker rm`, `docker compose down`) and a new one is created. The courses sometimes say "restart" where they mean this.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

@@ -1,9 +1,11 @@
 ---
 title: "RAG and Agent Backends"
 description: "RAG and Agent Backends: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"RAG and Agent Backends | FastAPI notes"}]
+head: [{"tag":"title","content":"RAG and Agent Backends | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"22. RAG and Agent Backends","order":23}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -460,6 +462,8 @@ These solutions were not run.
 - [Model Context Protocol](https://modelcontextprotocol.io/introduction)
 - [OWASP Top 10 for LLM applications](https://genai.owasp.org/llm-top-10/)
 - [Claude: tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

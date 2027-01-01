@@ -2,7 +2,10 @@
 title: "Redis interview questions"
 description: "Redis interview questions: Data types, expiry, caching patterns and production topics."
 sidebar: {"label":"Interview questions","order":2}
+head: [{"tag":"style","content":"html:root{--hue:60}"}]
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/">Handbook</a><a href="/redis/interview/" aria-current="true">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 

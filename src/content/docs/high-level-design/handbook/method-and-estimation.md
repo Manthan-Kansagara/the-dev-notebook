@@ -1,9 +1,11 @@
 ---
 title: "Method and estimation"
 description: "You are asked to plan a restaurant, not to cook one dish. First you find out who will eat there, then you draw the floor plan, and only then do you argue about the oven."
-head: [{"tag":"title","content":"Method and estimation | High Level Design notes"}]
+head: [{"tag":"title","content":"Method and estimation | High Level Design notes"},{"tag":"style","content":"html:root{--hue:15}"}]
 sidebar: {"label":"1. Method and estimation","order":1}
 ---
+
+<nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -332,10 +334,10 @@ Three to try: 100 million requests a day is about 1,160 per second. 1,000 writes
 
 Being wrong by a factor of two rarely matters. Being wrong by a factor of a hundred usually changes the architecture. Change the assumptions and calculate again.
 
-*Sources: `01-interview-framework.md`, `22-estimation.md`.*
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen and [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
+**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen, [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny, and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
 
 </div>

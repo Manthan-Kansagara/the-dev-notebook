@@ -1,0 +1,23 @@
+{
+ "handbook.md": [
+  [
+   "- **No usable captions:** Neso 27, 57, 59, 62 and Gate Smashers 5, 58, 88, 90.\n",
+   "- Some lectures had no usable captions. Those topics come from official documentation and general knowledge.\n"
+  ],
+  [
+   "- **Adverts only:** Neso 72-77 point to chapters on the Neso website and app.\n",
+   ""
+  ],
+  [
+   "The edges are not fully readable in the transcript. They match",
+   "They match"
+  ]
+ ],
+ "rules": [
+  [
+   "<code>&#124;</code>",
+   "",
+   "`\\|`"
+  ]
+ ]
+}

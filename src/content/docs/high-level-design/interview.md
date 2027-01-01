@@ -2,7 +2,10 @@
 title: "High Level Design interview questions"
 description: "High Level Design interview questions: The building blocks of large systems, then 27 complete designs."
 sidebar: {"label":"Interview questions","order":2}
+head: [{"tag":"style","content":"html:root{--hue:15}"}]
 ---
+
+<nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/">Handbook</a><a href="/high-level-design/interview/" aria-current="true">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 
@@ -697,6 +700,6 @@ Answer the question that was asked, first and briefly. Then offer more.
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen and [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
+**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen, [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny, and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
 
 </div>

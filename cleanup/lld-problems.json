@@ -1,0 +1,35 @@
+{
+ "rules": [
+  [
+   "30 problem notes in `[^`]+`\\. This handbook condenses them\\. The",
+   "",
+   "My own solutions. Seven problems follow videos by InterviewWithBunny; the other 23 are written from general knowledge. The"
+  ],
+  [
+   "; longer programs are in `examples/[^`]+`",
+   "",
+   ""
+  ],
+  [
+   "All code here comes from `examples/03-booking/` and was run",
+   "",
+   "All code here was run"
+  ],
+  [
+   "All output below comes from `examples/[^`]+`\\.",
+   "",
+   "All output below comes from real runs."
+  ],
+  [
+   " All code comes from `examples/06-commerce-trading/`\\.",
+   "",
+   " All code was run."
+  ],
+  [
+   "; the full programs are in `examples/07-algorithms-infra`\\. There, some small classes of the diagrams are plain functions or dictionaries\\.",
+   "",
+   ". Some small classes of the diagrams are plain functions or dictionaries."
+  ]
+ ],
+ "handbook.md": []
+}

@@ -1,0 +1,12 @@
+{
+ "handbook.md": [
+  [
+   "a GitHub repository and the PDF *Linux Short Notes* (`../file.pdf`):",
+   "a GitHub repository and a short PDF of Linux notes:"
+  ],
+  [
+   "- Sources: the full subtitles of all three videos, the reference PDF with its command pictures, the repository's command lists and both sets of handwritten notes, and standard Linux knowledge. The subtitles are machine-made, and those of the Hindi video were read mostly in machine translation, so single words may be wrong.",
+   "- Based on the captions of all three videos, the PDF, the repository's command lists and standard Linux knowledge. Captions are machine-made, so single words may be wrong."
+  ]
+ ]
+}

@@ -1,9 +1,11 @@
 ---
 title: "SQL and Relational Database Design"
 description: "SQL and Relational Database Design: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"SQL and Relational Database Design | FastAPI notes"}]
+head: [{"tag":"title","content":"SQL and Relational Database Design | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"8. SQL and Relational Database Design","order":9}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -721,6 +723,8 @@ The last statement changed no rows, because the owner did not match. An API shou
 - [PostgreSQL: multicolumn indexes](https://www.postgresql.org/docs/current/indexes-multicolumn.html)
 - [PostgreSQL: identity columns](https://www.postgresql.org/docs/current/ddl-identity-columns.html)
 - [SQLite: foreign key support](https://www.sqlite.org/foreignkeys.html)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

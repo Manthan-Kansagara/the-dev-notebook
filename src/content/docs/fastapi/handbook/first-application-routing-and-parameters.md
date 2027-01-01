@@ -1,9 +1,11 @@
 ---
 title: "First Application, Routing and Parameters"
 description: "First Application, Routing and Parameters: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"First Application, Routing and Parameters | FastAPI notes"}]
+head: [{"tag":"title","content":"First Application, Routing and Parameters | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"3. First Application, Routing and Parameters","order":4}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -670,6 +672,8 @@ GET /posts/Bad_Slug  ->  422
 - [ASGI specification](https://asgi.readthedocs.io/)
 - [Uvicorn](https://www.uvicorn.org/)
 - [uv](https://docs.astral.sh/uv/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

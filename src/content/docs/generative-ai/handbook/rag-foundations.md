@@ -1,9 +1,11 @@
 ---
 title: "RAG Foundations"
 description: "RAG Foundations: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"RAG Foundations | Generative AI notes"}]
+head: [{"tag":"title","content":"RAG Foundations | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"5. RAG Foundations","order":6}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -356,6 +358,8 @@ assert cited <= retrieved
 | `rag_queue/queue/worker.py` | **Reviewed but not executed** |
 | Exercise solutions | **Reviewed but not executed** |
 | Tool comparison, fine-tuning comparison | **General knowledge; not benchmarked** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

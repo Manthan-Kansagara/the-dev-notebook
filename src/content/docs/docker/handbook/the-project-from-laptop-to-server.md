@@ -1,9 +1,11 @@
 ---
 title: "The project: from laptop to server"
 description: "Write code, box it, store the box, open it on the server."
-head: [{"tag":"title","content":"The project: from laptop to server | Docker notes"}]
+head: [{"tag":"title","content":"The project: from laptop to server | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"12. The project: from laptop to server","order":12}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -84,6 +86,8 @@ The video configures Mongo Express with `ME_CONFIG_MONGODB_SERVER`. The current 
 :::
 
 For a server, replace `build: .` with the full registry image name, and run `docker login` first.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

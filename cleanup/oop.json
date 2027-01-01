@@ -1,0 +1,24 @@
+{
+ "handbook.md": [
+  [
+   "- **Hindi captions (Learn Coding):** translated into English by Claude while reading, not by an official translation. Lectures 1-20 were read in full with filler words removed. Lectures 21-87 were read as key explanation passages; parts where code is dictated were mostly skipped.\n",
+   "- Some lectures had no usable captions. Those topics come from official documentation and general knowledge.\n"
+  ],
+  [
+   "- **Captions not downloaded (31 of 148; YouTube refused the requests):** Learn Coding 34, Kunal 2, 3, 4, 7, Telusko 26 and 30-54. For Kunal, his notes and code are used. The other topics are covered from official documentation and standard Java, so they hold no examples from those lectures. Each chapter names its gaps at the top.\n",
+   ""
+  ],
+  [
+   "- **Advert only:** Telusko 24.\n",
+   ""
+  ],
+  [
+   "- **Garbled captions:** many Learn Coding lectures (automatic Hindi captions).\n",
+   ""
+  ],
+  [
+   "- **Kunal's PDFs** are handwritten pages without text and were not used.\n",
+   ""
+  ]
+ ]
+}

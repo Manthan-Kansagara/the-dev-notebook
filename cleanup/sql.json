@@ -4,6 +4,10 @@
   "handbook.md": [
    "### 22.3 Where each course doc is covered",
    "## 23. The video course, chapter by chapter"
+  ],
+  "practice.md": [
+   "## Coverage: every problem and its entry",
+   "## Checklist: more practice in `Mysql-course/`"
   ]
  },
  "handbook.md": [
@@ -46,6 +50,12 @@
   [
    "After `bonus-problems/set-01-rolling-sum-pattern.md`.",
    "Based on the rolling sum pattern in the public `Mysql-course` repository."
+  ]
+ ],
+ "practice.md": [
+  [
+   "every problem from `Mysql-course`, with a coverage table at the end.",
+   "the problems from the MIT-licensed [Mysql-course repository](https://github.com/vivekpandey76/Mysql-course) by Vivek Pandey."
   ]
  ]
 }

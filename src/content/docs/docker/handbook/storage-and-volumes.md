@@ -1,9 +1,11 @@
 ---
 title: "Storage and volumes"
 description: "Keep important things in a drawer outside the box, so throwing the box away does not lose them."
-head: [{"tag":"title","content":"Storage and volumes | Docker notes"}]
+head: [{"tag":"title","content":"Storage and volumes | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"9. Storage and volumes","order":9}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -66,6 +68,8 @@ The clerk who stacks the sheets and makes copies when you edit.
 :::caution[Good to know]{icon="add-document"}
 The course names AUFS as Ubuntu's default. AUFS and device mapper have since been removed; **overlay2** is the classic default, and new Engine 29 installs use the containerd image store with the `overlayfs` snapshotter.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

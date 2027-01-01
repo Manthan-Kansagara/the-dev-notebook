@@ -1,9 +1,11 @@
 ---
 title: "Designs: social, chat and media"
 description: "A telephone exchange combined with a post office. If your friend is on the line, the message goes straight through; if not, it waits in their mailbox."
-head: [{"tag":"title","content":"Designs: social, chat and media | High Level Design notes"}]
+head: [{"tag":"title","content":"Designs: social, chat and media | High Level Design notes"},{"tag":"style","content":"html:root{--hue:15}"}]
 sidebar: {"label":"8. Designs: social, chat and media","order":8}
 ---
+
+<nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -300,10 +302,10 @@ A location-based recommendation service plus a **mutual-like detector**, whose m
 
 **Trap:** The source lecture keeps swipes only on the phone. Then the server cannot know that A liked B when B likes A. Passes may stay local or approximate, but **right swipes must reach the server**.
 
-*Sources: `29-chat-whatsapp.md`, `30-twitter.md`, `31-instagram-newsfeed.md`, `32-video-streaming.md`, `33-drive-dropbox.md`, `34-web-crawler.md`, `37-tinder.md`.*
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen and [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
+**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen, [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny, and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
 
 </div>

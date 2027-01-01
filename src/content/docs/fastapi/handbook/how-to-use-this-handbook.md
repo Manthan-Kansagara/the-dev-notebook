@@ -1,9 +1,11 @@
 ---
 title: "How to use this handbook"
 description: "How to use this handbook: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"How to use this handbook | FastAPI notes"}]
+head: [{"tag":"title","content":"How to use this handbook | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"How to use this handbook","order":1}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -40,6 +42,8 @@ Every section has a number of the form chapter.section, so 5.3 is section 3 of c
 A block labelled "Real output" was produced by running that code on Windows 11 with Python 3.11.9 (containers use their own Python), on 24 December 2026 unless the chapter says otherwise. Long responses end with "...". Timings differ between machines. A line beginning "Not run" marks an example that was not executed. Outputs written inside the chapter text, such as sample HTTP exchanges, were recorded while the chapter was written. Solutions are not run unless they say so. Chapters 21 and 22 use a simulated model API, so no real model was called.
 
 The security findings about the course repository are for learning and for fixing your own copy. Do not use them against systems you do not own.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

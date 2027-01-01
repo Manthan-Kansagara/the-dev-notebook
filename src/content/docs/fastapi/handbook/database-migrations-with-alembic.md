@@ -1,9 +1,11 @@
 ---
 title: "Database Migrations with Alembic"
 description: "Database Migrations with Alembic: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Database Migrations with Alembic | FastAPI notes"}]
+head: [{"tag":"title","content":"Database Migrations with Alembic | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"11. Database Migrations with Alembic","order":12}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -351,6 +353,8 @@ These solutions were not run.
 - [Alembic tutorial](https://alembic.sqlalchemy.org/en/latest/tutorial.html)
 - [Alembic autogenerate](https://alembic.sqlalchemy.org/en/latest/autogenerate.html)
 - [Alembic cookbook](https://alembic.sqlalchemy.org/en/latest/cookbook.html)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

@@ -1,9 +1,11 @@
 ---
 title: "Embeddings and Vector Search"
 description: "Embeddings and Vector Search: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Embeddings and Vector Search | Generative AI notes"}]
+head: [{"tag":"title","content":"Embeddings and Vector Search | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"4. Embeddings and Vector Search","order":5}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -364,6 +366,8 @@ for start in range(0, len(texts), 100):
 | Qdrant snippet in section 4.5.4, corrected ending, exercise solutions | **Reviewed but not executed** (Qdrant local mode itself is exercised in Chapter 5) |
 | Model dimensions and limits | **Documentation-based** |
 | Index types and database comparison | **General knowledge; not benchmarked** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

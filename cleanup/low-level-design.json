@@ -1,0 +1,40 @@
+{
+ "handbook.md": [],
+ "rules": [
+  [
+   "40 lesson notes in `[^`]+`, written from low level design video lectures\\. This handbook condenses them\\.",
+   "",
+   "My own summary of 40 low level design lessons by Aditya Tandon."
+  ],
+  [
+   " in one small program in `examples/01-oop-uml/pillars\\.py`",
+   "",
+   " in one small program that I ran"
+  ],
+  [
+   " `examples/01-oop-uml/atm\\.py` shows all of these except the crash\\.",
+   "",
+   ""
+  ],
+  [
+   "^The examples in `examples/02-solid` show .*$\\n",
+   "m",
+   ""
+  ],
+  [
+   "The example `examples/[^`]+` lets",
+   "",
+   "A small test program lets"
+  ],
+  [
+   "In `examples/04-structural/flyweight_memory\\.py`, with",
+   "",
+   "In my test, with"
+  ],
+  [
+   "checked by running `examples/[^`]+`",
+   "",
+   "checked by running the program"
+  ]
+ ]
+}

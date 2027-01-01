@@ -1,9 +1,11 @@
 ---
 title: "Security"
 description: "Security: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Security | Generative AI notes"}]
+head: [{"tag":"title","content":"Security | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"15. Security","order":16}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -353,6 +355,8 @@ requests.get(safe_url(url_from_model), timeout=10, allow_redirects=False)
 | Repository risk table | **Reviewed** from source code; no attacks were run against your applications |
 | Tools and legal notes | **General knowledge; verify before relying on them** |
 | Exercise solutions | **Reviewed but not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

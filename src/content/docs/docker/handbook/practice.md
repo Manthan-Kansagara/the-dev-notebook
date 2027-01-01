@@ -1,9 +1,11 @@
 ---
 title: "Practice"
 description: "Practice: a chapter of the Docker handbook."
-head: [{"tag":"title","content":"Practice | Docker notes"}]
+head: [{"tag":"title","content":"Practice | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"17. Practice","order":17}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -26,6 +28,8 @@ sidebar: {"label":"17. Practice","order":17}
 6. Mount a named volume at the data path and do not use `-v` with `down`.
 7. Run `registry:3`, tag as `localhost:5000/name:tag`, push.
 8. `docker run --memory 256m --cpus 1 image`.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

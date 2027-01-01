@@ -1,9 +1,11 @@
 ---
 title: "Designs: platforms and infrastructure"
 description: "An alarm clock for programs, shared by a whole company. The work happens even if the machine doing it dies."
-head: [{"tag":"title","content":"Designs: platforms and infrastructure | High Level Design notes"}]
+head: [{"tag":"title","content":"Designs: platforms and infrastructure | High Level Design notes"},{"tag":"style","content":"html:root{--hue:15}"}]
 sidebar: {"label":"10. Designs: platforms and infrastructure","order":10}
 ---
+
+<nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -392,10 +394,10 @@ A crash after the data was sent can cause a duplicate; the Message-ID header hel
 
 **Trap:** Calling the other server inside the user's Send request. It can be slow or down for hours.
 
-*Sources: `42-job-scheduler.md`, `43-collaborative-editor.md`, `44-stock-broker.md`, `45-leaderboard.md`, `46-distributed-logging.md`, `47-payment-gateway.md`, `48-learning-platform.md`, `49-email-service.md`.*
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen and [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
+**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen, [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny, and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
 
 </div>

@@ -1,9 +1,11 @@
 ---
 title: "Model Context Protocol (MCP)"
 description: "Model Context Protocol (MCP): a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Model Context Protocol (MCP) | Generative AI notes"}]
+head: [{"tag":"title","content":"Model Context Protocol (MCP) | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"11. Model Context Protocol (MCP)","order":12}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -353,6 +355,8 @@ if not path.is_relative_to(ROOT):
 | `mcp.js` | **Executed and verified** with a copy that has installed dependencies |
 | Streamable HTTP, IDE configuration, MCP Inspector | **Documentation-based or general knowledge; not executed** |
 | Exercise solutions | **Reviewed but not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

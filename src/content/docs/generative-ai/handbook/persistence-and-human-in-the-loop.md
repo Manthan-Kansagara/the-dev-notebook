@@ -1,9 +1,11 @@
 ---
 title: "Persistence and Human-in-the-Loop"
 description: "Persistence and Human-in-the-Loop: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Persistence and Human-in-the-Loop | Generative AI notes"}]
+head: [{"tag":"title","content":"Persistence and Human-in-the-Loop | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"9. Persistence and Human-in-the-Loop","order":10}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -364,6 +366,8 @@ x = interrupt(q)
 | `chat_graph` and `09_human_in_loop` as scripts | **Environment-dependent; not executed** (need MongoDB; Docker was not running) |
 | Corrected snippets, exercise solutions | **Reviewed but not executed** |
 | Postgres, Temporal | **Documentation-based** or general knowledge |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

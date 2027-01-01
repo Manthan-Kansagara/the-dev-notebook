@@ -1,9 +1,11 @@
 ---
 title: "Scaling, load balancing and caching"
 description: "A food stall becomes a chain: first a bigger stove, then more cooks, then a manager who shares out the orders, then branches in other cities. You add each one only when the queue demands it."
-head: [{"tag":"title","content":"Scaling, load balancing and caching | High Level Design notes"}]
+head: [{"tag":"title","content":"Scaling, load balancing and caching | High Level Design notes"},{"tag":"style","content":"html:root{--hue:15}"}]
 sidebar: {"label":"3. Scaling, load balancing and caching","order":3}
 ---
+
+<nav class="doc-tabs" aria-label="High Level Design documents" data-pagefind-ignore><a href="/high-level-design/handbook/" aria-current="true">Handbook</a><a href="/high-level-design/interview/">Interview</a><a href="/high-level-design/visual/">Visual guide</a><a href="/high-level-design/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>27 system designs</span><a href="/pdf/High_Level_Design_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -344,10 +346,10 @@ Peak traffic is several times higher. Most companies buy this service (CloudFron
 
 **Trap:** Never let a shared cache store one user's private page. Serve private files with **signed URLs** or signed cookies that expire.
 
-*Sources: `04-scaling-to-millions.md`, `05-load-balancing.md`, `06-consistent-hashing.md`, `10-caching.md`, `11-cdn.md`.*
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen and [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
+**Sources:** my own summary, based on [System Design Playlist](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) by Gaurav Sen, [System Design Interview Question](https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47) by InterviewWithBunny, and [System Design Interview](https://www.youtube.com/playlist?list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8) by ByteByteGo, with corrections and additions.
 
 </div>

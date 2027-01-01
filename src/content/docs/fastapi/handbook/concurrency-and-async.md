@@ -1,9 +1,11 @@
 ---
 title: "Concurrency and Async"
 description: "Concurrency and Async: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Concurrency and Async | FastAPI notes"}]
+head: [{"tag":"title","content":"Concurrency and Async | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"2. Concurrency and Async","order":3}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -980,6 +982,8 @@ test_solutions.py::test_to_thread_does_not_block PASSED
 - [SQLAlchemy: asyncio extension](https://docs.sqlalchemy.org/en/21/orm/extensions/asyncio.html)
 - [HTTPX: Async support](https://www.python-httpx.org/async/)
 - [HTTPX: Timeouts](https://www.python-httpx.org/advanced/timeouts/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

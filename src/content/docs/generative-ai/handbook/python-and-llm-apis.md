@@ -1,9 +1,11 @@
 ---
 title: "Python and LLM APIs"
 description: "Python and LLM APIs: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Python and LLM APIs | Generative AI notes"}]
+head: [{"tag":"title","content":"Python and LLM APIs | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"2. Python and LLM APIs","order":3}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -471,6 +473,8 @@ def cost_usd(usage, in_price=0.10, out_price=0.50):
 | Corrected script in section 2.4.1 and exercise solutions | **Reviewed but not executed** |
 | Error table, retry defaults, API differences | **Documentation-based** |
 | LiteLLM, Batch API usage, other SDKs | **Documentation-based or general knowledge; not run** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

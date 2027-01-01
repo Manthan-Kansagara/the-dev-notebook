@@ -1,0 +1,62 @@
+{
+ "rules": [
+  [
+   " Files: `examples/0\\d-[\\w-]+/`\\.",
+   "",
+   ""
+  ],
+  [
+   "cd examples/\\d+-([\\w-]+)",
+   "",
+   "cd $1"
+  ],
+  [
+   "-f examples/\\d+-([\\w-]+)/$",
+   "m",
+   "-f $1/"
+  ],
+  [
+   "(?<!`)examples/(?:\\d+-[\\w-]+/)?(?=[\\w-]+\\.yaml)",
+   "",
+   ""
+  ],
+  [
+   "^Run both \\(`[^`]+`\\):",
+   "m",
+   "Run both:"
+  ],
+  [
+   "Proof that data survives \\(`[^`]+`\\)",
+   "",
+   "Proof that data survives"
+  ],
+  [
+   "^`examples/08-fastapi-app/` puts",
+   "m",
+   "This example puts"
+  ],
+  [
+   "`examples/0\\d-[\\w-]+/(team\\.yaml)`",
+   "",
+   "`$1`"
+  ]
+ ],
+ "handbook.md": [
+  [
+   "`content.md`, which links two videos: ",
+   "My own summary of two videos: "
+  ],
+  [
+   " The second link in `content.md` was cut off, so the video was identified from its chapter list. Speech-to-text errors in the subtitles were corrected from context.",
+   ""
+  ],
+  [
+   "The files in `examples/` were run",
+   "The demo projects were run"
+  ],
+  [
+   "Snippets that are not in `examples/` were not all run.",
+   "Short snippets were not all run."
+  ]
+ ]
+}

@@ -1,9 +1,11 @@
 ---
 title: "Under the hood"
 description: "You type to a waiter (CLI), who passes the order through a window (API) to the kitchen (daemon)."
-head: [{"tag":"title","content":"Under the hood | Docker notes"}]
+head: [{"tag":"title","content":"Under the hood | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"13. Under the hood","order":13}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -56,6 +58,8 @@ docker run --cpus 0.5 --memory 100m nginx
 ```
 
 In our test this showed `memory.max` = 104857600 and `cpu.max` = 50000 100000 inside the container. `--cpus 0.5` means half of **one** CPU, not 50% of the whole host.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

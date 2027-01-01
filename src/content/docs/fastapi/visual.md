@@ -2,7 +2,10 @@
 title: "FastAPI visual guide"
 description: "FastAPI visual guide: HTTP, async, validation, databases, login, testing and deployment."
 sidebar: {"label":"Visual guide","order":3}
+head: [{"tag":"style","content":"html:root{--hue:210}"}]
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/" aria-current="true">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 

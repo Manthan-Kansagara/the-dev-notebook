@@ -1,9 +1,11 @@
 ---
 title: "Strings"
 description: "Put a value in a named box, and read it back."
-head: [{"tag":"title","content":"Strings | Redis notes"}]
+head: [{"tag":"title","content":"Strings | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"4. Strings","order":4}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -127,6 +129,8 @@ Redis has **substring operations**. The second video leaves these as reading.
 | `APPEND user:1 _g` | Value becomes `piyush_g`, returns 8 |
 | `GETRANGE user:1 0 2` | `piy` |
 | `SETRANGE user:1 0 P` | Value becomes `Piyush_g` |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

@@ -1,0 +1,28 @@
+{
+ "rules": [
+  [
+   " The full story is in `examples/10-todo-app`\\.",
+   "",
+   ""
+  ]
+ ],
+ "handbook.md": [
+  [
+   "- The transcript of the to-do app video was read in full (automatic English captions).\n",
+   ""
+  ],
+  [
+   "- The two freeCodeCamp transcripts were read in full. The captions of the Kunal Kushwaha video are badly garbled, so its chapter list was used for coverage, and only the wedding-photo example is taken from what is said in it.",
+   "- The captions of the Kunal Kushwaha video are hard to read, so its chapter list was used for coverage."
+  ],
+  [
+   "`main` on the left, `feature/title` on the right. They join in a merge commit, which has two parents.",
+   "`main` is the left line and `feature/title` the right one. Both end in a merge commit, which has two parents."
+  ]
+ ],
+ "cut": {
+  "handbook.md": [
+   "#### Exercise 5: one project from start to finish"
+  ]
+ }
+}

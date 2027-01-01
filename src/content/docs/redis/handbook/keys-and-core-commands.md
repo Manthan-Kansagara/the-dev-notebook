@@ -1,9 +1,11 @@
 ---
 title: "Keys and core commands"
 description: "Name a key like an address: what kind of thing, then which one."
-head: [{"tag":"title","content":"Keys and core commands | Redis notes"}]
+head: [{"tag":"title","content":"Keys and core commands | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"3. Keys and core commands","order":3}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -108,6 +110,8 @@ A command for one type, run on a key of another, fails with `WRONGTYPE`. The fir
 :::caution[Good to know]{icon="add-document"}
 "S is the set prefix" is a good memory aid, but not a rule: `SET`, `SCAN`, `SORT` and `STRLEN` are not set commands.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

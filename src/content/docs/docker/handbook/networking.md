@@ -1,9 +1,11 @@
 ---
 title: "Networking"
 description: "Docker gives containers a private street (bridge), lets them move into your own house (host) or cuts them off (none)."
-head: [{"tag":"title","content":"Networking | Docker notes"}]
+head: [{"tag":"title","content":"Networking | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"8. Networking","order":8}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -66,6 +68,8 @@ Name lookup does **not** work on the default `bridge` network. The concept cours
 **Inside** a network use the service name and the container port. **Outside** use `localhost` (or the host IP) and the published port. This is why the project app's connection string changes from `localhost` to `mongodb` once the app runs in a container.
 
 Isolation works by giving containers **network namespaces** joined by virtual Ethernet pairs.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

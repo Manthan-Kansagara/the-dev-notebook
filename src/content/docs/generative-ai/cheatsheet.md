@@ -2,7 +2,10 @@
 title: "Generative AI cheat sheet"
 description: "Generative AI cheat sheet: LLM APIs, prompting, RAG, agents, MCP, memory, evaluation and security."
 sidebar: {"label":"Cheat sheet","order":4}
+head: [{"tag":"style","content":"html:root{--hue:290}"}]
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/" aria-current="true">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Revision_Cheat_Sheet.pdf">Cheat sheet PDF</a></p>
 

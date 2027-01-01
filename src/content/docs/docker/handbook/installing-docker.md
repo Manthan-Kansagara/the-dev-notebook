@@ -1,9 +1,11 @@
 ---
 title: "Installing Docker"
 description: "On Linux you install the engine. On Windows and Mac you install an app that brings a hidden Linux machine with it."
-head: [{"tag":"title","content":"Installing Docker | Docker notes"}]
+head: [{"tag":"title","content":"Installing Docker | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"4. Installing Docker","order":4}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -35,6 +37,8 @@ Several things in the courses are outdated.
 
 **Docker Toolbox** is deprecated; use Docker Desktop. **WSL 2** lets Windows Home run Docker Desktop, so Pro or Enterprise is no longer required. **HyperKit** on Mac was replaced by Apple's virtualisation framework. The old **Enterprise Edition** was sold to Mirantis. The convenience script is not recommended for production. Docker Desktop needs a paid subscription in larger companies.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

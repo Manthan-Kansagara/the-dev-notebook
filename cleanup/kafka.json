@@ -1,0 +1,23 @@
+{
+ "rules": [
+  [
+   " The files are in `examples/`\\.",
+   "",
+   ""
+  ]
+ ],
+ "handbook.md": [
+  [
+   "`CONTENT.md`, which links two videos: ",
+   "My own summary of two videos: "
+  ],
+  [
+   " Speech-to-text errors in the subtitles were corrected from context.",
+   ""
+  ],
+  [
+   "The sample outputs and the files in `examples/` were run",
+   "The sample outputs and full programs were run"
+  ]
+ ]
+}

@@ -1,12 +1,57 @@
 {
-  "site": "https://backend-concepts-at-a-glance.vercel.app",
+  "name": "The Dev Notebook",
+  "site": "https://the-dev-notebook.vercel.app",
   "portfolio": "https://portfolio-ochre-ten-68.vercel.app",
   "pdfBase": "/pdf",
+  "areas": [
+    {
+      "name": "Programming",
+      "hue": 210
+    },
+    {
+      "name": "AI",
+      "hue": 290
+    },
+    {
+      "name": "CS fundamentals",
+      "hue": 165
+    },
+    {
+      "name": "DevOps and tools",
+      "hue": 60
+    },
+    {
+      "name": "System design",
+      "hue": 15
+    }
+  ],
   "subjects": [
+    {
+      "slug": "python",
+      "title": "Python",
+      "area": "Programming",
+      "source": "01-programming/python",
+      "checked": "December 2026",
+      "about": "Data types, functions, classes, async, Pydantic and real projects.",
+      "versions": "Python 3.13",
+      "credits": [
+        {
+          "title": "Python course code",
+          "by": "Hitesh Choudhary",
+          "url": "https://github.com/hiteshchoudhary/python-udemy"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Python_Learning_Handbook",
+        "interview": "Python_Interview_Answer_Guide",
+        "visual": "Python_Visual_Learning_Guide",
+        "cheatsheet": "Python_Revision_Cheat_Sheet"
+      }
+    },
     {
       "slug": "fastapi",
       "title": "FastAPI",
-      "area": "Backend and AI",
+      "area": "Programming",
       "source": "01-programming/fastapi",
       "checked": "December 2026",
       "about": "HTTP, async, validation, databases, login, testing and deployment.",
@@ -26,9 +71,68 @@
       }
     },
     {
+      "slug": "backend-concepts",
+      "title": "Backend Concepts",
+      "area": "Programming",
+      "source": "01-programming/backend-concepts",
+      "checked": "December 2026",
+      "about": "HTTP, APIs, databases, caching, scaling, security and DevOps.",
+      "versions": "Python, SQL and Go examples",
+      "credits": [
+        {
+          "title": "Backend from First Principles",
+          "by": "Sriniously",
+          "url": "https://www.youtube.com/watch?v=0Rwb4Xmlcwc"
+        },
+        {
+          "title": "API Design and Architecture",
+          "by": "Caleb Curry",
+          "url": "https://www.youtube.com/watch?v=XvFmUE-36Kc"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Backend_Concepts_Learning_Handbook",
+        "interview": "Backend_Concepts_Interview_Answer_Guide",
+        "visual": "Backend_Concepts_Visual_Learning_Guide",
+        "cheatsheet": "Backend_Concepts_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "frontend",
+      "title": "Frontend",
+      "area": "Programming",
+      "source": "01-programming/frontend",
+      "checked": "December 2026",
+      "about": "JavaScript, TypeScript, React, Vite and TanStack Query.",
+      "versions": "React 19, TypeScript 7 and Vite 8",
+      "credits": [
+        {
+          "title": "JavaScript",
+          "by": "Hitesh Choudhary",
+          "url": "https://github.com/hiteshchoudhary/js-hindi-youtube"
+        },
+        {
+          "title": "TypeScript",
+          "by": "Hitesh Choudhary",
+          "url": "https://github.com/hiteshchoudhary/typescript-youtube-22"
+        },
+        {
+          "title": "React",
+          "by": "Hitesh Choudhary",
+          "url": "https://github.com/hiteshchoudhary/chai-aur-react"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Frontend_Learning_Handbook",
+        "interview": "Frontend_Interview_Answer_Guide",
+        "visual": "Frontend_Visual_Learning_Guide",
+        "cheatsheet": "Frontend_Revision_Cheat_Sheet"
+      }
+    },
+    {
       "slug": "generative-ai",
       "title": "Generative AI",
-      "area": "Backend and AI",
+      "area": "AI",
       "source": "02-ai/genai",
       "checked": "December 2026",
       "about": "LLM APIs, prompting, RAG, agents, MCP, memory, evaluation and security.",
@@ -50,7 +154,7 @@
     {
       "slug": "sql",
       "title": "SQL",
-      "area": "Data",
+      "area": "CS fundamentals",
       "source": "03-cs-fundamentals/sql",
       "checked": "December 2026",
       "about": "Queries, joins, window functions, indexes and transactions.",
@@ -76,34 +180,195 @@
         "handbook": "SQL_Learning_Handbook",
         "interview": "SQL_Interview_Answer_Guide",
         "visual": "SQL_Visual_Learning_Guide",
-        "cheatsheet": "SQL_Revision_Cheat_Sheet"
+        "cheatsheet": "SQL_Revision_Cheat_Sheet",
+        "practice": "SQL_Practice_Workbook"
       }
     },
     {
-      "slug": "redis",
-      "title": "Redis",
-      "area": "Data",
-      "source": "04-devops-and-tools/redis",
+      "slug": "dbms",
+      "title": "DBMS",
+      "area": "CS fundamentals",
+      "source": "03-cs-fundamentals/dbms",
       "checked": "December 2026",
-      "about": "Data types, expiry, caching patterns and production topics.",
-      "versions": "Redis 7.4",
+      "about": "ER models, normal forms, transactions, locking and indexes.",
+      "versions": "PostgreSQL 18, MySQL 8.4 and Oracle PL/SQL",
       "credits": [
         {
-          "title": "Redis Crash Course",
-          "by": "Web Dev Simplified",
-          "url": "https://www.youtube.com/watch?v=jgpVdJB2sKQ"
-        },
-        {
-          "title": "Redis Crash Course (Hindi)",
-          "by": "Piyush Garg",
-          "url": "https://www.youtube.com/watch?v=Vx2zPMPvmug"
+          "title": "DBMS playlist",
+          "by": "Gate Smashers",
+          "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y"
         }
       ],
       "pdfs": {
-        "handbook": "Redis_Learning_Handbook",
-        "interview": "Redis_Interview_Answer_Guide",
-        "visual": "Redis_Visual_Learning_Guide",
-        "cheatsheet": "Redis_Revision_Cheat_Sheet"
+        "handbook": "DBMS_Learning_Handbook",
+        "interview": "DBMS_Interview_Answer_Guide",
+        "visual": "DBMS_Visual_Learning_Guide",
+        "cheatsheet": "DBMS_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "computer-networks",
+      "title": "Computer Networks",
+      "area": "CS fundamentals",
+      "source": "03-cs-fundamentals/computer-networks",
+      "checked": "December 2026",
+      "about": "Layers, IP addressing, routing, TCP, DNS and network security.",
+      "versions": "TCP/IP, OSI and GATE topics",
+      "credits": [
+        {
+          "title": "Computer Networks",
+          "by": "Neso Academy",
+          "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx"
+        },
+        {
+          "title": "Computer Networking course",
+          "by": "Kunal Kushwaha",
+          "url": "https://youtu.be/IPvYjXCsTg8"
+        },
+        {
+          "title": "Computer Networks",
+          "by": "Gate Smashers",
+          "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Computer_Networks_Learning_Handbook",
+        "interview": "Computer_Networks_Interview_Answer_Guide",
+        "visual": "Computer_Networks_Visual_Learning_Guide",
+        "cheatsheet": "Computer_Networks_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "operating-systems",
+      "title": "Operating Systems",
+      "area": "CS fundamentals",
+      "source": "03-cs-fundamentals/operating-systems",
+      "checked": "December 2026",
+      "about": "Processes, threads, scheduling, deadlocks, memory and files.",
+      "versions": "Concepts, Linux and GATE topics",
+      "credits": [
+        {
+          "title": "Operating System",
+          "by": "Neso Academy",
+          "url": "https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O"
+        },
+        {
+          "title": "Operating System",
+          "by": "Gate Smashers",
+          "url": "https://www.youtube.com/playlist?list=PLxCzCOWd7aiGz9donHRrE9I3Mwn6XdP8p"
+        },
+        {
+          "title": "Operating System",
+          "by": "CodeHelp",
+          "url": "https://www.youtube.com/playlist?list=PLDzeHZWIZsTr3nwuTegHLa2qlI81QweYG"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Operating_Systems_Learning_Handbook",
+        "interview": "Operating_Systems_Interview_Answer_Guide",
+        "visual": "Operating_Systems_Visual_Learning_Guide",
+        "cheatsheet": "Operating_Systems_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "oop",
+      "title": "Object-Oriented Programming",
+      "area": "CS fundamentals",
+      "source": "03-cs-fundamentals/oop",
+      "checked": "December 2026",
+      "about": "Classes, inheritance, polymorphism, interfaces, exceptions and collections.",
+      "versions": "Java 25, with Python and C++",
+      "credits": [
+        {
+          "title": "OOP in Java (Hindi)",
+          "by": "Learn Coding",
+          "url": "https://www.youtube.com/playlist?list=PLqleLpAMfxGCbdaJ6SoExDfHrTfRDeWeG"
+        },
+        {
+          "title": "Object Oriented Programming",
+          "by": "Kunal Kushwaha",
+          "url": "https://www.youtube.com/playlist?list=PL9gnSGHSqcno1G3XjUbwzXHL8_EttOuKk"
+        },
+        {
+          "title": "Java tutorial",
+          "by": "Telusko",
+          "url": "https://www.youtube.com/playlist?list=PLsyeobzWxl7oa1WO9n4cP3OY9nOtUcZIg"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Object_Oriented_Programming_Learning_Handbook",
+        "interview": "Object_Oriented_Programming_Interview_Answer_Guide",
+        "visual": "Object_Oriented_Programming_Visual_Learning_Guide",
+        "cheatsheet": "Object_Oriented_Programming_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "linux",
+      "title": "Linux",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/linux",
+      "checked": "December 2026",
+      "about": "Shell, files, permissions, processes, services, networking and scripts.",
+      "versions": "Ubuntu 26.04 and the Red Hat family",
+      "credits": [
+        {
+          "title": "Introduction to Linux",
+          "by": "freeCodeCamp.org",
+          "url": "https://youtu.be/sWbUDq4S6Y8"
+        },
+        {
+          "title": "Linux For DevOps In One Shot (Hindi)",
+          "by": "TrainWithShubham",
+          "url": "https://youtu.be/e01GGTKmtpc"
+        },
+        {
+          "title": "Introduction to Linux & Terminal Commands",
+          "by": "Kunal Kushwaha",
+          "url": "https://youtu.be/iwolPf6kN-k"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Linux_Learning_Handbook",
+        "interview": "Linux_Interview_Answer_Guide",
+        "visual": "Linux_Visual_Learning_Guide",
+        "cheatsheet": "Linux_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "git-github",
+      "title": "Git and GitHub",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/git-github",
+      "checked": "December 2026",
+      "about": "Commits, branches, merging, undoing mistakes and pull requests.",
+      "versions": "Git 2.56 and GitHub",
+      "credits": [
+        {
+          "title": "Complete Git and GitHub Tutorial",
+          "by": "Kunal Kushwaha",
+          "url": "https://youtu.be/apGV9Kg7ics"
+        },
+        {
+          "title": "Git and GitHub for Beginners",
+          "by": "Gwen Faraday, freeCodeCamp.org",
+          "url": "https://youtu.be/RGOj5yH7evk"
+        },
+        {
+          "title": "Git & GitHub Crash Course",
+          "by": "Sumit Saha, freeCodeCamp.org",
+          "url": "https://youtu.be/mAFoROnOfHs"
+        },
+        {
+          "title": "Git Click Forever",
+          "by": "Zachary Huang",
+          "url": "https://www.youtube.com/watch?v=PlG2avF6nK8"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Git_and_GitHub_Learning_Handbook",
+        "interview": "Git_and_GitHub_Interview_Answer_Guide",
+        "visual": "Git_and_GitHub_Visual_Learning_Guide",
+        "cheatsheet": "Git_and_GitHub_Revision_Cheat_Sheet"
       }
     },
     {
@@ -131,6 +396,168 @@
         "interview": "Docker_Interview_Answer_Guide",
         "visual": "Docker_Visual_Learning_Guide",
         "cheatsheet": "Docker_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "kubernetes",
+      "title": "Kubernetes",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/kubernetes",
+      "checked": "December 2026",
+      "about": "Pods, Deployments, Services, storage, Ingress, Helm and scaling.",
+      "versions": "Kubernetes 1.37 and Helm 4",
+      "credits": [
+        {
+          "title": "Kubernetes Tutorial for Beginners",
+          "by": "TechWorld with Nana",
+          "url": "https://youtu.be/X48VuDVv0do"
+        },
+        {
+          "title": "Kubernetes Crash Course",
+          "by": "KodeKloud",
+          "url": "https://youtu.be/XuSQU5Grv1g"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Kubernetes_Learning_Handbook",
+        "interview": "Kubernetes_Interview_Answer_Guide",
+        "visual": "Kubernetes_Visual_Learning_Guide",
+        "cheatsheet": "Kubernetes_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "ci-cd",
+      "title": "CI/CD",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/ci-cd",
+      "checked": "December 2026",
+      "about": "Automated tests, GitHub Actions, safe releases and rollbacks.",
+      "versions": "GitHub Actions and Node.js 22",
+      "credits": [
+        {
+          "title": "CI/CD Click Forever",
+          "by": "Zachary Huang",
+          "url": "https://www.youtube.com/watch?v=ySw7u7Zn_P4"
+        }
+      ],
+      "pdfs": {
+        "handbook": "CI_CD_Learning_Handbook",
+        "interview": "CI_CD_Interview_Answer_Guide",
+        "visual": "CI_CD_Visual_Learning_Guide",
+        "cheatsheet": "CI_CD_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "nginx",
+      "title": "Nginx",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/nginx",
+      "checked": "December 2026",
+      "about": "Web server, reverse proxy, HTTPS and load balancing.",
+      "versions": "Nginx 1.30",
+      "credits": [
+        {
+          "title": "NGINX Explained in 100 Seconds",
+          "by": "Fireship",
+          "url": "https://www.youtube.com/watch?v=JKxlsvZXG7c"
+        },
+        {
+          "title": "Master Nginx with Docker",
+          "by": "Geekific",
+          "url": "https://www.youtube.com/watch?v=Cg5yC2VFJJ0"
+        },
+        {
+          "title": "Nginx Explained in Hindi",
+          "by": "Code Step By Step",
+          "url": "https://www.youtube.com/watch?v=cn17PIgdMqk"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Nginx_Learning_Handbook",
+        "interview": "Nginx_Interview_Answer_Guide",
+        "visual": "Nginx_Visual_Learning_Guide",
+        "cheatsheet": "Nginx_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "kafka",
+      "title": "Kafka",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/kafka",
+      "checked": "December 2026",
+      "about": "Topics, partitions, consumer groups, reliability and speed.",
+      "versions": "Apache Kafka 4.4",
+      "credits": [
+        {
+          "title": "Apache Kafka Explained",
+          "by": "Finematics",
+          "url": "https://youtu.be/JalUUBKdcA0"
+        },
+        {
+          "title": "Why is Kafka fast?",
+          "by": "ByteByteGo",
+          "url": "https://youtu.be/UNUz1-msbOM"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Kafka_Learning_Handbook",
+        "interview": "Kafka_Interview_Answer_Guide",
+        "visual": "Kafka_Visual_Learning_Guide",
+        "cheatsheet": "Kafka_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "rabbitmq",
+      "title": "RabbitMQ",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/rabbitmq",
+      "checked": "December 2026",
+      "about": "Exchanges, queues, routing, reliability and the Kafka comparison.",
+      "versions": "RabbitMQ 4.4",
+      "credits": [
+        {
+          "title": "RabbitMQ vs Kafka Explained",
+          "by": "IT k Funde",
+          "url": "https://youtu.be/tnYP7_gWSSg"
+        },
+        {
+          "title": "RabbitMQ in 5 Minutes",
+          "by": "Bernhard Wenzel",
+          "url": "https://youtu.be/deG25y_r6OY"
+        }
+      ],
+      "pdfs": {
+        "handbook": "RabbitMQ_Learning_Handbook",
+        "interview": "RabbitMQ_Interview_Answer_Guide",
+        "visual": "RabbitMQ_Visual_Learning_Guide",
+        "cheatsheet": "RabbitMQ_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "redis",
+      "title": "Redis",
+      "area": "DevOps and tools",
+      "source": "04-devops-and-tools/redis",
+      "checked": "December 2026",
+      "about": "Data types, expiry, caching patterns and production topics.",
+      "versions": "Redis 7.4",
+      "credits": [
+        {
+          "title": "Redis Crash Course",
+          "by": "Web Dev Simplified",
+          "url": "https://www.youtube.com/watch?v=jgpVdJB2sKQ"
+        },
+        {
+          "title": "Redis Crash Course (Hindi)",
+          "by": "Piyush Garg",
+          "url": "https://www.youtube.com/watch?v=Vx2zPMPvmug"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Redis_Learning_Handbook",
+        "interview": "Redis_Interview_Answer_Guide",
+        "visual": "Redis_Visual_Learning_Guide",
+        "cheatsheet": "Redis_Revision_Cheat_Sheet"
       }
     },
     {
@@ -163,6 +590,50 @@
         "interview": "High_Level_Design_Interview_Answer_Guide",
         "visual": "High_Level_Design_Visual_Learning_Guide",
         "cheatsheet": "High_Level_Design_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "low-level-design",
+      "title": "Low Level Design",
+      "area": "System design",
+      "source": "05-system-design/lld",
+      "checked": "December 2026",
+      "about": "OOP, UML, SOLID, design patterns and 12 complete projects.",
+      "versions": "Python 3.11",
+      "credits": [
+        {
+          "title": "Low Level Design course",
+          "by": "Aditya Tandon",
+          "url": "https://www.youtube.com/playlist?list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT"
+        }
+      ],
+      "pdfs": {
+        "handbook": "Low_Level_Design_Learning_Handbook",
+        "interview": "Low_Level_Design_Interview_Answer_Guide",
+        "visual": "Low_Level_Design_Visual_Learning_Guide",
+        "cheatsheet": "Low_Level_Design_Revision_Cheat_Sheet"
+      }
+    },
+    {
+      "slug": "lld-problems",
+      "title": "LLD Interview Problems",
+      "area": "System design",
+      "source": "05-system-design/lld-interview",
+      "checked": "December 2026",
+      "about": "30 machine coding problems, from a parking lot to a rate limiter.",
+      "versions": "Python 3.11",
+      "credits": [
+        {
+          "title": "System Design Interview Question",
+          "by": "InterviewWithBunny",
+          "url": "https://www.youtube.com/playlist?list=PLPtUyMfD0mNJDZg50fg2CptjLBavHot47"
+        }
+      ],
+      "pdfs": {
+        "handbook": "LLD_Interview_Problems_Learning_Handbook",
+        "interview": "LLD_Interview_Problems_Interview_Answer_Guide",
+        "visual": "LLD_Interview_Problems_Visual_Learning_Guide",
+        "cheatsheet": "LLD_Interview_Problems_Revision_Cheat_Sheet"
       }
     }
   ]

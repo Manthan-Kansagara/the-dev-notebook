@@ -1,9 +1,11 @@
 ---
 title: "Files, Streaming, Server-Sent Events and WebSockets"
 description: "Files, Streaming, Server-Sent Events and WebSockets: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Files, Streaming, Server-Sent Events and WebSockets | FastAPI notes"}]
+head: [{"tag":"title","content":"Files, Streaming, Server-Sent Events and WebSockets | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"16. Files, Streaming, Server-Sent Events and WebSockets","order":17}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -388,6 +390,8 @@ These solutions were not run.
 - [FastAPI: Server-Sent Events](https://fastapi.tiangolo.com/tutorial/server-sent-events/)
 - [FastAPI: WebSockets](https://fastapi.tiangolo.com/advanced/websockets/)
 - [OWASP File Upload Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

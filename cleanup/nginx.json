@@ -1,0 +1,24 @@
+{
+ "handbook.md": [
+  [
+   "three videos, all read as transcripts: ",
+   "My own summary of three videos: "
+  ],
+  [
+   " Speech-to-text errors were corrected from context.",
+   ""
+  ],
+  [
+   "The files in `examples/` were run",
+   "The configuration files were run"
+  ],
+  [
+   "come from `examples/02-reverse-proxy/` (Nginx 1.30.9)",
+   "come from a real run with Nginx 1.30.9"
+  ],
+  [
+   "tested file from `examples/01-static-site/`:",
+   "tested file:"
+  ]
+ ]
+}

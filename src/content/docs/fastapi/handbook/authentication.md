@@ -1,9 +1,11 @@
 ---
 title: "Authentication"
 description: "Authentication: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Authentication | FastAPI notes"}]
+head: [{"tag":"title","content":"Authentication | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"12. Authentication","order":13}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -442,6 +444,8 @@ These solutions were not run.
 - [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
 - [PyJWT](https://pyjwt.readthedocs.io/)
 - [RFC 8725, JWT best current practices](https://www.rfc-editor.org/rfc/rfc8725)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

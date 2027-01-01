@@ -1,9 +1,11 @@
 ---
 title: "Dependency Injection"
 description: "Dependency Injection: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Dependency Injection | FastAPI notes"}]
+head: [{"tag":"title","content":"Dependency Injection | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"6. Dependency Injection","order":7}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -646,6 +648,8 @@ The third-party commands were not run. Do not add a container until plain `Depen
 - [FastAPI: advanced dependencies](https://fastapi.tiangolo.com/advanced/advanced-dependencies/)
 - [FastAPI: bigger applications](https://fastapi.tiangolo.com/tutorial/bigger-applications/)
 - [FastAPI release notes](https://fastapi.tiangolo.com/release-notes/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

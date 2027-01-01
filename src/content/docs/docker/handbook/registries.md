@@ -1,9 +1,11 @@
 ---
 title: "Registries"
 description: "A registry is the library, a repository is one book title, a tag is the edition."
-head: [{"tag":"title","content":"Registries | Docker notes"}]
+head: [{"tag":"title","content":"Registries | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"11. Registries","order":11}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -67,6 +69,8 @@ Other machines use the host's IP or domain name.
 :::caution[Good to know]{icon="add-document"}
 Docker expects HTTPS for any registry that is not on localhost. Add TLS and authentication before sharing one.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

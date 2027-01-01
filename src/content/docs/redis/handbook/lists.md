@@ -1,9 +1,11 @@
 ---
 title: "Lists"
 description: "A row of items. You can add or take from either end."
-head: [{"tag":"title","content":"Lists | Redis notes"}]
+head: [{"tag":"title","content":"Lists | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"6. Lists","order":6}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -122,6 +124,8 @@ The reply names the key and the value, because one `BLPOP` can watch several lis
 :::caution[Good to know]{icon="add-document"}
 Other blocking commands are `BLMOVE` and `BLMPOP`. A popped item is gone: if the worker crashes, the job is lost. For reliable queues use `BLMOVE` into a "processing" list, or use streams with consumer groups (section 10). Give each blocking worker its own connection.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

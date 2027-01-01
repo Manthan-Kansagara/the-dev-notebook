@@ -1,9 +1,11 @@
 ---
 title: "Other types"
 description: "A very long row of on/off switches."
-head: [{"tag":"title","content":"Other types | Redis notes"}]
+head: [{"tag":"title","content":"Other types | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"12. Other types","order":12}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -77,6 +79,8 @@ These four commands were **not run**: on the plain `redis:7-alpine` image they g
 :::caution[Good to know]{icon="add-document"}
 **HyperLogLog** (not in the videos) counts unique items approximately (about 0.81% error) in at most 12 KB: `PFADD visitors u1 u2 u3 u1`, then `PFCOUNT visitors` gives 3. Redis 8 also includes probabilistic types such as Bloom filters and a new vector set type.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

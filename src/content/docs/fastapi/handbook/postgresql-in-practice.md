@@ -1,9 +1,11 @@
 ---
 title: "PostgreSQL in Practice"
 description: "PostgreSQL in Practice: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"PostgreSQL in Practice | FastAPI notes"}]
+head: [{"tag":"title","content":"PostgreSQL in Practice | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"10. PostgreSQL in Practice","order":11}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -437,6 +439,8 @@ These solutions were not run.
 - [PostgreSQL documentation](https://www.postgresql.org/docs/current/)
 - [Connection settings](https://www.postgresql.org/docs/current/runtime-config-connection.html)
 - [SQLAlchemy PostgreSQL dialect](https://docs.sqlalchemy.org/en/21/dialects/postgresql.html)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

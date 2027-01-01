@@ -1,9 +1,11 @@
 ---
 title: "Responses and Error Handling"
 description: "Responses and Error Handling: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Responses and Error Handling | FastAPI notes"}]
+head: [{"tag":"title","content":"Responses and Error Handling | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"5. Responses and Error Handling","order":6}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -639,6 +641,8 @@ With a database, also add a unique constraint: two requests can pass this check 
 - [FastAPI: handling errors](https://fastapi.tiangolo.com/tutorial/handling-errors/)
 - [FastAPI release notes](https://fastapi.tiangolo.com/release-notes/)
 - [RFC 9457, Problem Details](https://www.rfc-editor.org/rfc/rfc9457)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

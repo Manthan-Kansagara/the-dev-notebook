@@ -1,9 +1,11 @@
 ---
 title: "Best practices and common mistakes"
 description: "Best practices and common mistakes: a chapter of the Docker handbook."
-head: [{"tag":"title","content":"Best practices and common mistakes | Docker notes"}]
+head: [{"tag":"title","content":"Best practices and common mistakes | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"16. Best practices and common mistakes","order":16}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -42,6 +44,8 @@ Clean up with care:
 docker system df          # what uses space
 docker system prune       # removes stopped containers, unused networks, dangling images, build cache
 ```
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

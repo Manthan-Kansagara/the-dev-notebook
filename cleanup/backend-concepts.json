@@ -1,0 +1,15 @@
+{
+ "rules": [
+  [
+   "\\b919876543210\\b",
+   "",
+   "915550100199"
+  ]
+ ],
+ "handbook.md": [
+  [
+   "This handbook condenses the longer notes in `source/`, which were written from those lectures. ",
+   "This handbook is my own summary of them. "
+  ]
+ ]
+}

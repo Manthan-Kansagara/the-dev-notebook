@@ -1,4 +1,4 @@
-# Backend Concepts at a Glance
+# The Dev Notebook
 
 Study notes as a website: handbooks, interview questions, visual guides and cheat sheets. Built with Astro Starlight.
 

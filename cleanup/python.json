@@ -1,0 +1,776 @@
+{
+ "linkBase": "https://github.com/hiteshchoudhary/python-udemy/blob/main/",
+ "links": [
+  {
+   "id": "1c2f05608a25",
+   "file": "00_python/non_python_code.py"
+  },
+  {
+   "id": "821950902042",
+   "file": "00_python/non_python_shop.py"
+  },
+  {
+   "id": "e7e8b330b797",
+   "file": "02_datatypes/chapter_1.py"
+  },
+  {
+   "id": "c8cd27426651",
+   "file": "02_datatypes/chapter_2.py"
+  },
+  {
+   "id": "8d0f467c10e8",
+   "file": "02_datatypes/chapter_3.py"
+  },
+  {
+   "id": "1d17795ade3c",
+   "file": "02_datatypes/chapter_4.py"
+  },
+  {
+   "id": "5c4b053227d2",
+   "file": "02_datatypes/chapter_5.py"
+  },
+  {
+   "id": "200929f5aa02",
+   "file": "02_datatypes/chapter_6.py"
+  },
+  {
+   "id": "482ac8ec65d6",
+   "file": "02_datatypes/chapter_7.py"
+  },
+  {
+   "id": "cfed10fb61b3",
+   "file": "02_datatypes/chapter_8.py"
+  },
+  {
+   "id": "f0776dfc2c0b",
+   "file": "02_datatypes/chapter_9.py"
+  },
+  {
+   "id": "7342fffac547",
+   "file": "02_datatypes/chapter_10.py"
+  },
+  {
+   "id": "832f1b6b3cf5",
+   "file": "02_datatypes/chapter_11.py"
+  },
+  {
+   "id": "57589877b4ea",
+   "file": "03_conditionals/snak_suggestion.py"
+  },
+  {
+   "id": "3f40531acd05",
+   "file": "03_conditionals/chai_price_calculator.py"
+  },
+  {
+   "id": "b8be122346f0",
+   "file": "03_conditionals/smart_thermostat.py"
+  },
+  {
+   "id": "a6784f575cf4",
+   "file": "03_conditionals/train_seat.py"
+  },
+  {
+   "id": "83aa6884ec1b",
+   "file": "04_loops/05_order_summary.py"
+  },
+  {
+   "id": "fa87ba3989e7",
+   "file": "04_loops/06_tea-temperature.py"
+  },
+  {
+   "id": "83ff5abcec17",
+   "file": "04_loops/07_put_of_order.py"
+  },
+  {
+   "id": "25d1459a800e",
+   "file": "04_loops/08_for_else.py"
+  },
+  {
+   "id": "3afd8e5b4312",
+   "file": "04_loops/08_for_else.py"
+  },
+  {
+   "id": "f6f623652ef5",
+   "file": "04_loops/09_walrus.py"
+  },
+  {
+   "id": "17bab5c005b2",
+   "file": "04_loops/10_dictionary_case.py"
+  },
+  {
+   "id": "f4abd3856509",
+   "file": "04_loops/10_dictionary_case.py"
+  },
+  {
+   "id": "c6f2ed4f5058",
+   "file": "05_functions/01_duplication.py"
+  },
+  {
+   "id": "33e3ae25ef3e",
+   "file": "05_functions/02_complex.py"
+  },
+  {
+   "id": "f947fe6a5410",
+   "file": "05_functions/03_hiding.py"
+  },
+  {
+   "id": "412dcd31eccd",
+   "file": "05_functions/04_readability.py"
+  },
+  {
+   "id": "31197824805a",
+   "file": "05_functions/05_trace.py"
+  },
+  {
+   "id": "756de2e08aa6",
+   "file": "05_functions/06_scopes.py"
+  },
+  {
+   "id": "a1e06a335761",
+   "file": "05_functions/07_nonlocal.py"
+  },
+  {
+   "id": "05890560218c",
+   "file": "05_functions/08_global_scope.py"
+  },
+  {
+   "id": "e1bdb7c97df7",
+   "file": "05_functions/09_input_params.py"
+  },
+  {
+   "id": "48b430877bfa",
+   "file": "05_functions/10_return.py"
+  },
+  {
+   "id": "1f04efd0155b",
+   "file": "05_functions/11_types_of_functions.py"
+  },
+  {
+   "id": "ad6493df6bb2",
+   "file": "05_functions/12_built_in.py"
+  },
+  {
+   "id": "e5dc9425af81",
+   "file": "06_chai_business/recipes/flavors.py"
+  },
+  {
+   "id": "2e4e5a1b3413",
+   "file": "06_chai_business/main.py"
+  },
+  {
+   "id": "f757e764148b",
+   "file": "07_comprehensions/01_list_compre.py"
+  },
+  {
+   "id": "c33dd6c8d90e",
+   "file": "07_comprehensions/02_set_compre.py"
+  },
+  {
+   "id": "aa88ffe827bd",
+   "file": "07_comprehensions/03_dict_compre.py"
+  },
+  {
+   "id": "262369474477",
+   "file": "08_generators/01_basics.py"
+  },
+  {
+   "id": "4483c8b99c2a",
+   "file": "08_generators/02_infinite_generators.py"
+  },
+  {
+   "id": "5d76eb4924cc",
+   "file": "08_generators/03_send_generators.py"
+  },
+  {
+   "id": "6acd16955008",
+   "file": "08_generators/04_close_generator.py"
+  },
+  {
+   "id": "6eb9bd039f09",
+   "file": "09_decorators/01_basics.py"
+  },
+  {
+   "id": "34f876829c0b",
+   "file": "09_decorators/02_logging_decorator.py"
+  },
+  {
+   "id": "628565c64039",
+   "file": "09_decorators/03_auth_decorator.py"
+  },
+  {
+   "id": "7119ec577ba9",
+   "file": "10_oop/01_simple_class.py"
+  },
+  {
+   "id": "29c8d301ba21",
+   "file": "10_oop/02_namespace.py"
+  },
+  {
+   "id": "203f0d4eb805",
+   "file": "10_oop/03_attribute_shadowing.py"
+  },
+  {
+   "id": "e42be19aec14",
+   "file": "10_oop/04_self_args.py"
+  },
+  {
+   "id": "4c8cba86583e",
+   "file": "10_oop/05_init_objects.py"
+  },
+  {
+   "id": "78d9b870617e",
+   "file": "10_oop/06_inheritance_composition.py"
+  },
+  {
+   "id": "8ffa86a6effc",
+   "file": "10_oop/07_base_class.py"
+  },
+  {
+   "id": "51804e7c17f2",
+   "file": "10_oop/08_mro.py"
+  },
+  {
+   "id": "7330b1b91bfe",
+   "file": "10_oop/09_static_methods.py"
+  },
+  {
+   "id": "75f2d1af940f",
+   "file": "10_oop/10_classmethod.py"
+  },
+  {
+   "id": "aa3459d12fd7",
+   "file": "10_oop/11_propert_decorators.py"
+  },
+  {
+   "id": "434fe943c724",
+   "file": "11_exceptions/02_try_except.py"
+  },
+  {
+   "id": "31887273850e",
+   "file": "11_exceptions/03_complex_try.py"
+  },
+  {
+   "id": "eb7803370735",
+   "file": "11_exceptions/04_multiple_exception.py"
+  },
+  {
+   "id": "e2e0b78ecd0f",
+   "file": "11_exceptions/05_custom_exceptions.py"
+  },
+  {
+   "id": "562c402fb24d",
+   "file": "11_exceptions/06_custom_except_two.py"
+  },
+  {
+   "id": "c6362b946d1e",
+   "file": "11_exceptions/07_complete_order.py"
+  },
+  {
+   "id": "9b755a72b5b2",
+   "file": "11_exceptions/08_file_handling.py"
+  },
+  {
+   "id": "84c9feece1b5",
+   "file": "12_threads_concurrency/01_threading.py"
+  },
+  {
+   "id": "1b15e7b1fe33",
+   "file": "12_threads_concurrency/05_thread_one.py"
+  },
+  {
+   "id": "06a6152b58ef",
+   "file": "12_threads_concurrency/06_thread_two.py"
+  },
+  {
+   "id": "b0ed2321337b",
+   "file": "12_threads_concurrency/07_thread_download.py"
+  },
+  {
+   "id": "7a1c6f5707f7",
+   "file": "12_threads_concurrency/02_multiprocessing.py"
+  },
+  {
+   "id": "b9b019eb6304",
+   "file": "12_threads_concurrency/03_gil_threading.py"
+  },
+  {
+   "id": "399e377e65bb",
+   "file": "12_threads_concurrency/04_gil_multiprocessing.py"
+  },
+  {
+   "id": "c3ab3d29cd79",
+   "file": "12_threads_concurrency/09_process_one.py"
+  },
+  {
+   "id": "eb9f9f94087c",
+   "file": "12_threads_concurrency/10_process_two.py"
+  },
+  {
+   "id": "3a02e5929267",
+   "file": "12_threads_concurrency/08_thread_lock.py"
+  },
+  {
+   "id": "02a640282c35",
+   "file": "12_threads_concurrency/11_process_queue.py"
+  },
+  {
+   "id": "1955a0e3df9f",
+   "file": "12_threads_concurrency/12_process_value.py"
+  },
+  {
+   "id": "4d3e45a995a3",
+   "file": "12_threads_concurrency/07_thread_download.py"
+  },
+  {
+   "id": "e0a7e298a7f5",
+   "file": "13_async_python/01_async_one.py"
+  },
+  {
+   "id": "176c16b401a2",
+   "file": "13_async_python/02_async_two.py"
+  },
+  {
+   "id": "90cd511d6653",
+   "file": "13_async_python/03_async_three.py"
+  },
+  {
+   "id": "60d4391dac79",
+   "file": "13_async_python/04_thread_async.py"
+  },
+  {
+   "id": "4b69cc67a0f4",
+   "file": "13_async_python/05_process_async.py"
+  },
+  {
+   "id": "59c0350cf795",
+   "file": "13_async_python/06_bgworker.py"
+  },
+  {
+   "id": "1c2924b7d1a4",
+   "file": "13_async_python/07_daemon.py"
+  },
+  {
+   "id": "1a61af16b43a",
+   "file": "13_async_python/08_non_daemon.py"
+  },
+  {
+   "id": "69699ea6f213",
+   "file": "13_async_python/09_race_condition.py"
+  },
+  {
+   "id": "a8d6074e920e",
+   "file": "13_async_python/10_deadlock.py"
+  },
+  {
+   "id": "1c8e7c84711f",
+   "file": "14_pydantic/01_basics/first_model.py"
+  },
+  {
+   "id": "818e4ea6c4e0",
+   "file": "14_pydantic/01_basics/product_model.py"
+  },
+  {
+   "id": "34f3dfd4979a",
+   "file": "14_pydantic/01_basics/field_example.py"
+  },
+  {
+   "id": "5766427bf770",
+   "file": "14_pydantic/01_basics/employee_model.py"
+  },
+  {
+   "id": "5d645a1cb146",
+   "file": "14_pydantic/01_basics/field_validation.py"
+  },
+  {
+   "id": "52b5301fa8f0",
+   "file": "14_pydantic/01_basics/advance_validators.py"
+  },
+  {
+   "id": "58021806ca03",
+   "file": "14_pydantic/01_basics/computed_property.py"
+  },
+  {
+   "id": "ef59c358f8e1",
+   "file": "14_pydantic/01_basics/nested_model.py"
+  },
+  {
+   "id": "d54137f6240e",
+   "file": "14_pydantic/01_basics/advance_nested_model.py"
+  },
+  {
+   "id": "00aef2117dcd",
+   "file": "14_pydantic/01_basics/self_reference.py"
+  },
+  {
+   "id": "2a014fbf174a",
+   "file": "14_pydantic/02_serialization/serial.py"
+  },
+  {
+   "id": "2f6b1f09208b",
+   "file": "challenges/01_utilities/day_1.py"
+  },
+  {
+   "id": "8655899ff349",
+   "file": "challenges/01_utilities/day_2.py"
+  },
+  {
+   "id": "7d89642951c0",
+   "file": "challenges/01_utilities/day_3.py"
+  },
+  {
+   "id": "3e9b8e940131",
+   "file": "challenges/01_utilities/day_4.py"
+  },
+  {
+   "id": "963b69e587b5",
+   "file": "challenges/01_utilities/day_5.py"
+  },
+  {
+   "id": "66e8c0597ad7",
+   "file": "challenges/01_utilities/day_6.py"
+  },
+  {
+   "id": "e2f6454d726d",
+   "file": "challenges/01_utilities/day_7.py"
+  },
+  {
+   "id": "ff33412e0751",
+   "file": "challenges/01_utilities/day_8.py"
+  },
+  {
+   "id": "f1dfe799d32e",
+   "file": "challenges/01_utilities/day_9.py"
+  },
+  {
+   "id": "cf375579d5e1",
+   "file": "challenges/01_utilities/day_10.py"
+  },
+  {
+   "id": "2b90179c135a",
+   "file": "challenges/01_utilities/day_11.py"
+  },
+  {
+   "id": "00c582e02bea",
+   "file": "challenges/02_data_handling/day_1.py"
+  },
+  {
+   "id": "65407293a403",
+   "file": "challenges/02_data_handling/day_2.py"
+  },
+  {
+   "id": "08fd41523a73",
+   "file": "challenges/02_data_handling/day_3.py"
+  },
+  {
+   "id": "9e5f0f9abfaf",
+   "file": "challenges/02_data_handling/day_4.py"
+  },
+  {
+   "id": "e598188c13d2",
+   "file": "challenges/02_data_handling/day_5.py"
+  },
+  {
+   "id": "064df7f1480b",
+   "file": "challenges/02_data_handling/day_6.py"
+  },
+  {
+   "id": "4bbb53f27337",
+   "file": "challenges/02_data_handling/day_7.py"
+  },
+  {
+   "id": "9cbc2c3675e8",
+   "file": "challenges/02_data_handling/day_8.py"
+  },
+  {
+   "id": "236074e42e98",
+   "file": "challenges/02_data_handling/day_9.py"
+  },
+  {
+   "id": "55bcdf6c0271",
+   "file": "challenges/02_data_handling/day_10.py"
+  },
+  {
+   "id": "46cdb18ef5e1",
+   "file": "challenges/03_web_scraping/day_01.py"
+  },
+  {
+   "id": "6f674bfc9984",
+   "file": "challenges/03_web_scraping/day_02.py"
+  },
+  {
+   "id": "10fc5196500f",
+   "file": "challenges/03_web_scraping/day_03.py"
+  },
+  {
+   "id": "593dab4206ee",
+   "file": "challenges/03_web_scraping/day_04.py"
+  },
+  {
+   "id": "d48a5a292a6d",
+   "file": "challenges/03_web_scraping/day_05.py"
+  },
+  {
+   "id": "1936704c3c6b",
+   "file": "challenges/03_web_scraping/day_06.py"
+  },
+  {
+   "id": "9aa72c9dbcfd",
+   "file": "challenges/03_web_scraping/day_07.py"
+  },
+  {
+   "id": "a4d764402411",
+   "file": "challenges/03_web_scraping/day_08.py"
+  },
+  {
+   "id": "fe43717086be",
+   "file": "challenges/03_web_scraping/day_09.py"
+  },
+  {
+   "id": "a5279236aad7",
+   "file": "challenges/03_web_scraping/day_10.py"
+  },
+  {
+   "id": "663591af2f67",
+   "file": "challenges/04_automation/day_01.py"
+  },
+  {
+   "id": "d685fdac3dbd",
+   "file": "challenges/04_automation/day_02.py"
+  },
+  {
+   "id": "e9af6e9b47e0",
+   "file": "challenges/04_automation/day_03.py"
+  },
+  {
+   "id": "c036805874ca",
+   "file": "challenges/04_automation/day_04.py"
+  },
+  {
+   "id": "b538a4df90ad",
+   "file": "challenges/05_data_science/day_02.py"
+  },
+  {
+   "id": "e6843df0abf1",
+   "file": "challenges/05_data_science/day_03.py"
+  },
+  {
+   "id": "172a1214d89a",
+   "file": "challenges/05_data_science/day_04.py"
+  },
+  {
+   "id": "f9918406df57",
+   "file": "challenges/05_data_science/day_05.py"
+  },
+  {
+   "id": "4de79115be07",
+   "file": "challenges/05_data_science/day_06.py"
+  },
+  {
+   "id": "a08e7ca5121f",
+   "file": "challenges/05_data_science/day_07.py"
+  },
+  {
+   "id": "0e03c25c0c8c",
+   "file": "challenges/05_data_science/day_08.py"
+  },
+  {
+   "id": "5938eb5cd5b1",
+   "file": "challenges/05_data_science/day_09.py"
+  },
+  {
+   "id": "f04a32667065",
+   "file": "challenges/05_data_science/day_10.py"
+  },
+  {
+   "id": "055986ddcbb3",
+   "file": "challenges/06_url_shortner/models.py"
+  },
+  {
+   "id": "8246acb01324",
+   "file": "challenges/06_url_shortner/app.py"
+  },
+  {
+   "id": "10aaa19e36d9",
+   "file": "09_decorators/01_basics.py"
+  },
+  {
+   "id": "eac621298784",
+   "file": "12_threads_concurrency/07_thread_download.py"
+  },
+  {
+   "id": "20081cbc5e44",
+   "file": "13_async_python/04_thread_async.py"
+  },
+  {
+   "id": "f341955817d3",
+   "file": "14_pydantic/01_basics/product_model.py"
+  },
+  {
+   "id": "58eb2bb7870d",
+   "file": "14_pydantic/01_basics/nested_model.py"
+  },
+  {
+   "id": "8fb6b2738acd",
+   "file": "01_virtual/requirements.txt"
+  },
+  {
+   "id": "5c0881d493f6",
+   "file": "03_conditionals/mini_story_1.py"
+  },
+  {
+   "id": "494f64961119",
+   "file": "03_conditionals/delivery_fees_waiver.py"
+  },
+  {
+   "id": "6881dafc9cad",
+   "file": "04_loops/01_token_dispneser.py"
+  },
+  {
+   "id": "f0ed610b60aa",
+   "file": "04_loops/02_batch_chai.py"
+  },
+  {
+   "id": "1b69eb8c4d9a",
+   "file": "04_loops/03_tea_orders.py"
+  },
+  {
+   "id": "ce3484ed4dfd",
+   "file": "04_loops/04_tea_menu.py"
+  },
+  {
+   "id": "6f1198510a60",
+   "file": "07_comprehensions/04_genrator_compre.py"
+  },
+  {
+   "id": "18054964d245",
+   "file": "11_exceptions/01_basic.py"
+  }
+ ],
+ "cut": {
+  "interview.md": [
+   "### Talking about your project"
+  ]
+ },
+ "rules": [
+  [
+   "built from the `[^`]+` repository, your Eraser\\.io board and additional reliable material",
+   "",
+   "built from the public course code, the course board and additional reliable material"
+  ],
+  [
+   "^### \\d+\\.\\d+ Eraser board cross-reference\\n[\\s\\S]*?(?=^###? )",
+   "m",
+   ""
+  ],
+  [
+   "^### \\d+\\.\\d+ (References[^\\n]*)$",
+   "m",
+   "### $1"
+  ],
+  [
+   "^\\*\\*Eraser\\.io cross-reference:\\*\\*[^\\n]*\\n",
+   "m",
+   ""
+  ],
+  [
+   "\\*\\*Repository (?:code|file)\\*\\*[^\\n]*\\n\\n\\[See the course code: ([^\\]]+)\\]\\(([^)]+)\\)",
+   "",
+   "**Course code:** [`$1`]($2)"
+  ],
+  [
+   "Repository code",
+   "",
+   "Course code"
+  ],
+  [
+   "\\*\\*Repository file\\*\\*",
+   "",
+   "**Course file**"
+  ],
+  [
+   "The repository package",
+   "",
+   "The course package"
+  ],
+  [
+   "^\\*\\*Sources:\\*\\* (.*?), your Eraser\\.io board",
+   "m",
+   "**Course files:** $1, and the course board"
+  ],
+  [
+   "\\byour Eraser(?:\\.io)? board",
+   "",
+   "the course board"
+  ],
+  [
+   "\\bYour Eraser(?:\\.io)? board",
+   "",
+   "The course board"
+  ],
+  [
+   "\\bYour board",
+   "",
+   "The course board"
+  ],
+  [
+   "\\byour board",
+   "",
+   "the course board"
+  ],
+  [
+   "\\bThe (?:part of )the course board",
+   "",
+   "The part of the course board"
+  ],
+  [
+   "\\bYour repository",
+   "",
+   "The course repository"
+  ],
+  [
+   "\\byour repository",
+   "",
+   "the course repository"
+  ],
+  [
+   "[A-Z]:(?:\\\\\\w+)+\\\\(?=06_url)",
+   "",
+   ""
+  ],
+  [
+   "\\b9876543210\\b",
+   "",
+   "5550100199"
+  ],
+  [
+   "\\b9898989898\\b",
+   "",
+   "5550100101"
+  ],
+  [
+   "\\b9999888899\\b",
+   "",
+   "5550100102"
+  ]
+ ],
+ "handbook.md": [
+  [
+   "the Eraser board cross-reference and references",
+   "and references"
+  ],
+  [
+   "explains the topics with your code, its real output",
+   "explains the topics with the course code, its real output"
+  ],
+  [
+   "the repository challenges",
+   "the course challenges"
+  ]
+ ],
+ "visual.md": [
+  [
+   "in the handbook for your repository code and",
+   "in the handbook for the code and"
+  ]
+ ]
+}

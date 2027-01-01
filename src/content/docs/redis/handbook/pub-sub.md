@@ -1,9 +1,11 @@
 ---
 title: "Pub/Sub"
 description: "A radio station. Whoever is tuned in hears the message; whoever is not, misses it."
-head: [{"tag":"title","content":"Pub/Sub | Redis notes"}]
+head: [{"tag":"title","content":"Pub/Sub | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"13. Pub/Sub","order":13}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -63,6 +65,8 @@ Pub/Sub is **fire and forget**: nothing is stored, and an offline subscriber nev
 | Stored | No | Yes | Until popped |
 | Receivers | All subscribers | All readers, or one per group member | One |
 | Replay old messages | No | Yes | No |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

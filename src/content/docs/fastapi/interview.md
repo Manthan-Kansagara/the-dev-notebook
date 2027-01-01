@@ -2,7 +2,10 @@
 title: "FastAPI interview questions"
 description: "FastAPI interview questions: HTTP, async, validation, databases, login, testing and deployment."
 sidebar: {"label":"Interview questions","order":2}
+head: [{"tag":"style","content":"html:root{--hue:210}"}]
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/">Handbook</a><a href="/fastapi/interview/" aria-current="true">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 

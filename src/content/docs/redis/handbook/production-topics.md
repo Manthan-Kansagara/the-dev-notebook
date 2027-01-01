@@ -1,9 +1,11 @@
 ---
 title: "Production topics"
 description: "RAM forgets when the power goes. Redis can write to disk so it can remember."
-head: [{"tag":"title","content":"Production topics | Redis notes"}]
+head: [{"tag":"title","content":"Production topics | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"17. Production topics","order":17}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -232,6 +234,8 @@ The second video says you should not search or query data in Redis. As a rule fo
 6. `ZADD board 50 a 70 b 60 c`, then `ZRANGE board 0 2 REV WITHSCORES`.
 7. `GEOSEARCH places FROMLONLAT 77.2 28.6 BYRADIUS 2 km`.
 8. Put each parameter in the key, for example `products:category=2:page=3`, with a TTL.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

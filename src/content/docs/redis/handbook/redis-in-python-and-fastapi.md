@@ -1,9 +1,11 @@
 ---
 title: "Redis in Python and FastAPI"
 description: "The Python library for Redis. The method names are the commands in lower case."
-head: [{"tag":"title","content":"Redis in Python and FastAPI | Redis notes"}]
+head: [{"tag":"title","content":"Redis in Python and FastAPI | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"15. Redis in Python and FastAPI","order":15}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -134,6 +136,8 @@ curl localhost:8000/users/1
 ```
 
 After 100 requests to `GET` routes within a minute from one address, the answer is `429 Too Many Requests`.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

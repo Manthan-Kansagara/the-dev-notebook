@@ -1,9 +1,11 @@
 ---
 title: "Docker and Deployment"
 description: "Docker and Deployment: a chapter of the FastAPI handbook."
-head: [{"tag":"title","content":"Docker and Deployment | FastAPI notes"}]
+head: [{"tag":"title","content":"Docker and Deployment | FastAPI notes"},{"tag":"style","content":"html:root{--hue:210}"}]
 sidebar: {"label":"20. Docker and Deployment","order":21}
 ---
+
+<nav class="doc-tabs" aria-label="FastAPI documents" data-pagefind-ignore><a href="/fastapi/handbook/" aria-current="true">Handbook</a><a href="/fastapi/interview/">Interview</a><a href="/fastapi/visual/">Visual guide</a><a href="/fastapi/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>FastAPI 0.168 and Pydantic 2.14</span><a href="/pdf/FastAPI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -332,6 +334,8 @@ These solutions were not run.
 - [FastAPI: server workers](https://fastapi.tiangolo.com/deployment/server-workers/)
 - [Docker documentation](https://docs.docker.com/)
 - [uv with Docker](https://docs.astral.sh/uv/guides/integration/docker/)
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

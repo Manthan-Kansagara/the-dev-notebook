@@ -1,9 +1,11 @@
 ---
 title: "Redis in Node.js"
 description: "A library lets your code type the Redis commands for you."
-head: [{"tag":"title","content":"Redis in Node.js | Redis notes"}]
+head: [{"tag":"title","content":"Redis in Node.js | Redis notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"14. Redis in Node.js","order":14}
 ---
+
+<nav class="doc-tabs" aria-label="Redis documents" data-pagefind-ignore><a href="/redis/handbook/" aria-current="true">Handbook</a><a href="/redis/interview/">Interview</a><a href="/redis/visual/">Visual guide</a><a href="/redis/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Redis 7.4</span><a href="/pdf/Redis_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -130,6 +132,8 @@ init();
 ```
 
 A blocked connection can do nothing else, which is why the producer uses a second one.
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

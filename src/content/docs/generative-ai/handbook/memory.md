@@ -1,9 +1,11 @@
 ---
 title: "Memory"
 description: "Memory: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Memory | Generative AI notes"}]
+head: [{"tag":"title","content":"Memory | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"10. Memory","order":11}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -320,6 +322,8 @@ user_id = current_user.id
 | `memory/main.py` | **Environment-dependent; not executed** (needs Qdrant and Neo4j servers, Python 3.12) |
 | Cypher, other tools | **Documentation-based** or general knowledge; not executed |
 | Exercise solutions | **Reviewed but not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

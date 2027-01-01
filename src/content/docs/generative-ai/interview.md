@@ -2,7 +2,10 @@
 title: "Generative AI interview questions"
 description: "Generative AI interview questions: LLM APIs, prompting, RAG, agents, MCP, memory, evaluation and security."
 sidebar: {"label":"Interview questions","order":2}
+head: [{"tag":"style","content":"html:root{--hue:290}"}]
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/">Handbook</a><a href="/generative-ai/interview/" aria-current="true">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Interview_Answer_Guide.pdf">Interview questions PDF</a></p>
 

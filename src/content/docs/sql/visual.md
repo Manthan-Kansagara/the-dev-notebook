@@ -2,7 +2,10 @@
 title: "SQL visual guide"
 description: "SQL visual guide: Queries, joins, window functions, indexes and transactions."
 sidebar: {"label":"Visual guide","order":3}
+head: [{"tag":"style","content":"html:root{--hue:165}"}]
 ---
+
+<nav class="doc-tabs" aria-label="SQL documents" data-pagefind-ignore><a href="/sql/handbook/">Handbook</a><a href="/sql/interview/">Interview</a><a href="/sql/visual/" aria-current="true">Visual guide</a><a href="/sql/cheatsheet/">Cheat sheet</a><a href="/sql/practice/">Practice</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>PostgreSQL 18, with MySQL 8.4 notes</span><a href="/pdf/SQL_Visual_Learning_Guide.pdf">Visual guide PDF</a></p>
 
@@ -385,6 +388,6 @@ Mar 03 04 05 06 07 08 09
 
 <div class="credits" data-pagefind-ignore>
 
-**Sources:** my own summary, based on [SQL course (Hindi)](https://www.youtube.com/@chaiaurcode) by Chai aur Code and [sql-cc course data](https://github.com/wajeshubham/sql-cc) by wajeshubham and [Mysql-course (MIT licence)](https://github.com/vivekpandey76/Mysql-course) by Vivek Pandey, with corrections and additions.
+**Sources:** my own summary, based on [SQL course (Hindi)](https://www.youtube.com/@chaiaurcode) by Chai aur Code, [sql-cc course data](https://github.com/wajeshubham/sql-cc) by wajeshubham, and [Mysql-course (MIT licence)](https://github.com/vivekpandey76/Mysql-course) by Vivek Pandey, with corrections and additions.
 
 </div>

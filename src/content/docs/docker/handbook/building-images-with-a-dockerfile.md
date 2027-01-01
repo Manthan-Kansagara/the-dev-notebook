@@ -1,9 +1,11 @@
 ---
 title: "Building images with a Dockerfile"
 description: "The written recipe Docker follows to build your own image."
-head: [{"tag":"title","content":"Building images with a Dockerfile | Docker notes"}]
+head: [{"tag":"title","content":"Building images with a Dockerfile | Docker notes"},{"tag":"style","content":"html:root{--hue:60}"}]
 sidebar: {"label":"7. Building images with a Dockerfile","order":7}
 ---
+
+<nav class="doc-tabs" aria-label="Docker documents" data-pagefind-ignore><a href="/docker/handbook/" aria-current="true">Handbook</a><a href="/docker/interview/">Interview</a><a href="/docker/visual/">Visual guide</a><a href="/docker/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Docker Engine 29 and Compose v5</span><a href="/pdf/Docker_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -138,6 +140,8 @@ Set such values outside the image, so a change needs no rebuild.
 :::caution[Good to know]{icon="add-document"}
 Never put passwords in `ENV` or in the image; anyone with the image can read them. Use secrets or a secrets manager.
 :::
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

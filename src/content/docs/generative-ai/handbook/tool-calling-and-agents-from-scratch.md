@@ -1,9 +1,11 @@
 ---
 title: "Tool Calling and Agents from Scratch"
 description: "Tool Calling and Agents from Scratch: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Tool Calling and Agents from Scratch | Generative AI notes"}]
+head: [{"tag":"title","content":"Tool Calling and Agents from Scratch | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"7. Tool Calling and Agents from Scratch","order":8}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -401,6 +403,8 @@ seen.add(key)
 | `safe_agent.py`, `test_safe_agent.py` | **Executed and verified** (4 tests passed) |
 | Exercise solutions | **Reviewed but not executed** |
 | Agent SDK, multi-agent guidance | **General knowledge; not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

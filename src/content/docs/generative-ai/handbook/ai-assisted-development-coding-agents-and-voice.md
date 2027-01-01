@@ -1,9 +1,11 @@
 ---
 title: "AI-Assisted Development, Coding Agents and Voice"
 description: "AI-Assisted Development, Coding Agents and Voice: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"AI-Assisted Development, Coding Agents and Voice | Generative AI notes"}]
+head: [{"tag":"title","content":"AI-Assisted Development, Coding Agents and Voice | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"14. AI-Assisted Development, Coding Agents and Voice","order":15}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -383,6 +385,8 @@ return (r.stdout + r.stderr)[-4000:]
 | `vibe_coder` application, microphone, `todo.js` in a browser | **Not executed** |
 | Corrected snippets, exercise solutions | **Reviewed but not executed** |
 | Realtime API, frameworks, other products | **Documentation-based or general knowledge** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 

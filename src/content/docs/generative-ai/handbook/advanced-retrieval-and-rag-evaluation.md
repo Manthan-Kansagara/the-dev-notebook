@@ -1,9 +1,11 @@
 ---
 title: "Advanced Retrieval and RAG Evaluation"
 description: "Advanced Retrieval and RAG Evaluation: a chapter of the Generative AI handbook."
-head: [{"tag":"title","content":"Advanced Retrieval and RAG Evaluation | Generative AI notes"}]
+head: [{"tag":"title","content":"Advanced Retrieval and RAG Evaluation | Generative AI notes"},{"tag":"style","content":"html:root{--hue:290}"}]
 sidebar: {"label":"6. Advanced Retrieval and RAG Evaluation","order":7}
 ---
+
+<nav class="doc-tabs" aria-label="Generative AI documents" data-pagefind-ignore><a href="/generative-ai/handbook/" aria-current="true">Handbook</a><a href="/generative-ai/interview/">Interview</a><a href="/generative-ai/visual/">Visual guide</a><a href="/generative-ai/cheatsheet/">Cheat sheet</a></nav>
 
 <p class="doc-meta" data-pagefind-ignore><span>Checked December 2026</span><span>Python</span><a href="/pdf/Generative_AI_Learning_Handbook.pdf">Handbook PDF</a></p>
 
@@ -386,6 +388,8 @@ if faithfulness(context, answer_text) < 0.8:
 | Qdrant hybrid, cross-encoder, Ragas | **Documentation-based; not executed** |
 | Parent-child, contextual retrieval, sub-queries, step-back | **Explained, not executed**; contextual numbers are Anthropic's |
 | Exercise solutions | **Reviewed but not executed** |
+
+<p class="mark-read" data-pagefind-ignore><button type="button" data-mark-read hidden>Mark this chapter as read</button></p>
 
 <div class="credits" data-pagefind-ignore>
 
